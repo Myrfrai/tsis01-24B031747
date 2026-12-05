@@ -174,8 +174,17 @@ a { color: inherit; }
 .project-link { color: var(--accent); font-size: .88rem; font-weight: 550; text-decoration: none; }
 .project-link:hover { text-decoration: underline; }
 
-.interest-copy { width: min(100%, 1100px); margin: 0 auto; padding-top: 5px; }
-.interest-copy p { margin: 0; color: #4f4f4f; font-size: 1.12rem; }
+.interest-shortcuts { width: min(100%, 1100px); margin: 0 auto 34px; }
+.interest-shortcuts ul { display: grid; width: fit-content; gap: 5px; margin: 0; padding-left: 20px; }
+.interest-shortcuts a { color: var(--accent); font-weight: 550; text-decoration: none; }
+.interest-shortcuts a:hover { text-decoration: underline; }
+.interest-section { width: min(100%, 1100px); margin: 0 auto 42px; scroll-margin-top: 20px; }
+.interest-section h2 { margin: 0 0 18px; font-size: 1.35rem; font-weight: 620; }
+.interest-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); max-width: 720px; gap: 22px; align-items: start; }
+.interest-item { margin: 0; text-align: center; }
+.interest-item img { display: block; width: min(100%, 190px); height: 250px; margin: 0 auto; border-radius: 5px; background: #f6f6f6; object-fit: contain; }
+.interest-item figcaption { display: grid; gap: 3px; margin-top: 10px; font-size: .92rem; font-weight: 550; line-height: 1.4; }
+.sport-list { display: grid; width: fit-content; gap: 8px; margin: 0; padding-left: 20px; color: #4f4f4f; }
 
 a:focus-visible, select:focus-visible { outline: 3px solid #8e9aff; outline-offset: 3px; }
 

@@ -40,9 +40,59 @@
 
       <main class="main-content interests-content">
         <header class="page-heading"><h1 data-i18n="interestsHeading">Интересы</h1></header>
-        <section class="interest-copy" aria-label="Интересы">
-          <p data-i18n="interestsText">Чтение книг, гейминг, спортзал.</p>
-        </section>
+        <nav class="interest-shortcuts" aria-label="Быстрые переходы" data-i18n-aria="interestShortcutsAria">
+          <ul>
+            <li><a href="#gaming" data-i18n="gamingShortcut">Gaming</a></li>
+            <li><a href="#reading" data-i18n="readingShortcut">Reading</a></li>
+            <li><a href="#sport" data-i18n="sportShortcut">Sport</a></li>
+          </ul>
+        </nav>
+        <div class="interest-sections">
+          <section class="interest-section" id="reading" aria-labelledby="reading-heading">
+            <h2 id="reading-heading" data-i18n="readingHeading">Прочитанные книги</h2>
+            <div class="interest-gallery books-gallery">
+              <figure class="interest-item">
+                <img src="assets/book-cuckoos-nest.png" alt="Обложка книги One Flew Over the Cuckoo's Nest" data-i18n-alt="cuckoosAlt">
+                <figcaption data-i18n="cuckoosTitle">One Flew Over the Cuckoo's Nest</figcaption>
+              </figure>
+              <figure class="interest-item">
+                <img src="assets/book-1984.png" alt="Обложка книги 1984" data-i18n-alt="book1984Alt">
+                <figcaption data-i18n="book1984Title">1984</figcaption>
+              </figure>
+              <figure class="interest-item">
+                <img src="assets/book-great-gatsby.png" alt="Обложка книги The Great Gatsby" data-i18n-alt="gatsbyAlt">
+                <figcaption data-i18n="gatsbyTitle">The Great Gatsby</figcaption>
+              </figure>
+            </div>
+          </section>
+
+          <section class="interest-section" id="gaming" aria-labelledby="gaming-heading">
+            <h2 id="gaming-heading" data-i18n="gamingHeading">Гейминг</h2>
+            <div class="interest-gallery games-gallery">
+              <figure class="interest-item">
+                <img src="assets/game-deadlock.png" alt="Обложка игры Deadlock" data-i18n-alt="deadlockAlt">
+                <figcaption>Deadlock</figcaption>
+              </figure>
+              <figure class="interest-item">
+                <img src="assets/game-binding-of-isaac.png" alt="Обложка игры The Binding of Isaac: Repentance" data-i18n-alt="isaacAlt">
+                <figcaption>The Binding of Isaac: Repentance</figcaption>
+              </figure>
+              <figure class="interest-item">
+                <img src="assets/game-barotrauma.png" alt="Обложка игры Barotrauma" data-i18n-alt="barotraumaAlt">
+                <figcaption>Barotrauma</figcaption>
+              </figure>
+            </div>
+          </section>
+
+          <section class="interest-section" id="sport" aria-labelledby="sport-heading">
+            <h2 id="sport-heading" data-i18n="sportHeading">Спорт</h2>
+            <ul class="sport-list">
+              <li data-i18n="pullups">34 подтягивания</li>
+              <li data-i18n="benchPress">Жим лёжа — 70 кг</li>
+              <li data-i18n="running">Бег — 12 км за один раз</li>
+            </ul>
+          </section>
+        </div>
         <footer class="privacy-note" data-i18n="privacyNote">На сайте размещена только выбранная мной информация.</footer>
       </main>
     </div>

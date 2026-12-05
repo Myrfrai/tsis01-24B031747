@@ -1,13 +1,16 @@
 id,type,parent,text,priority,iteration
 FR-01,FR,,Provide navigation between Home Projects and Interests pages,Must,2
 FR-02,FR,,Show the approved profile photo third-year-student label and a concise overview on Home,Must,2
-FR-03,FR,,Show placeholder interests reading books gaming and going to the gym on Interests,Must,2
+FR-03,FR,,Show Gaming Reading and Sport shortcuts that jump to matching Interests sections,Must,2
 FR-04,FR,,Display all five supplied projects with concise repository-checked descriptions,Must,2
 FR-05,FR,,Link each project card to its matching public GitHub repository using HTTPS,Must,2
 FR-06,FR,,Provide clickable Gmail GitHub and LinkedIn icons in the sidebar with accessible names,Must,2
 FR-07,FR,,Allow visitors to switch between Kazakh Russian and English on every main page,Must,2
 FR-08,FR,,Keep the visitor on the corresponding page after changing language,Should,2
 FR-09,FR,,Show a short privacy statement in the portfolio,Should,2
+FR-10,FR,,Show the three supplied book covers with each title beneath it,Must,2
+FR-11,FR,,Show Deadlock The Binding of Isaac Repentance and Barotrauma with supplied images,Must,2
+FR-12,FR,,List 34 pull-ups a 70 kg bench press and a 12 km run under Sport,Must,2
 NFR-01,NFR,,Pages reflow for mobile and desktop without horizontal scrolling,Must,2
 NFR-02,NFR,,Use semantic structure keyboard-operable navigation visible focus readable contrast and meaningful alt text,Must,3
 NFR-03,NFR,,Keep unapproved personal data passwords tokens and private files out of the site and public repository,Must,3
@@ -27,7 +30,9 @@ US-04,US,,As a visitor who speaks Kazakh Russian or English I want to choose a l
 AC-06,AC,US-04,Given I select kk ru or en then essential content and controls appear in that language,Must,2
 AC-07,AC,US-04,Given I change language on a page then I remain on the corresponding page and its language is declared correctly,Must,2
 US-05,US,,As a student I want to find the owner's interests to identify shared topics,Should,2
-AC-08,AC,US-05,Given I open Interests then I find the current hobby placeholders reading books gaming and going to the gym,Should,2
+AC-08,AC,US-05,Given I open Interests when I select Gaming Reading or Sport then the page jumps to the matching section,Must,2
 US-06,US,,As a phone visitor I want to navigate and read project cards comfortably,Must,2
 AC-09,AC,US-06,Given I open each main page on a mobile viewport then text and controls are usable without horizontal scrolling,Must,3
 AC-10,AC,US-06,Given I navigate with a keyboard then links and language controls receive visible focus and can be activated,Must,3
+AC-11,AC,US-05,Given I open Reading then three supplied book covers and their titles appear,Must,2
+AC-12,AC,US-05,Given I open Interests then Gaming shows three named games and Sport shows the three supplied achievements,Must,2

@@ -5,6 +5,8 @@
 ## Student profile details supplied
 
 - Public name: **Daulet Yerzhanuly**.
+- KBTU major: **Information Systems**.
+- The student chose not to publish the previous school.
 - Public email: [02.yosma@gmail.com](mailto:02.yosma@gmail.com).
 - LinkedIn: [linkedin.com/in/myrfrai](https://www.linkedin.com/in/myrfrai/).
 - GitHub profile: [github.com/Myrfrai](https://github.com/Myrfrai).
@@ -28,8 +30,8 @@ Build an original, multi-page personal portfolio website from the student's sket
 
 Planned pages and content:
 
-1. Home: the supplied profile photo, the label **3rd-year student**, and a short overview. Put approved education details (KBTU, major, previous school), courses, achievements, and future plans in this overview so they remain part of the portfolio even without a separate About page.
-2. Interests: show the current placeholder text **reading books, gaming, and going to the gym**. This is draft content and should be replaced or confirmed before launch.
+1. Home: the supplied profile photo, the label **3rd-year student**, and a short overview that includes KBTU and the Information Systems major. Do not include the previous school.
+2. Interests: begin with a vertical list of shortcuts in this order: **Gaming**, **Reading**, **Sport**. Each shortcut jumps to its section on the same page. Reading shows book covers with titles beneath; Gaming shows the three supplied game images and names; Sport lists the supplied personal achievements.
 3. Projects: a separate page with the five current ML/data projects listed below. Stack the projects as horizontal rows: project image on the left and a concise description on the right. On narrow screens, each row can stack vertically.
 
 The site supports Kazakh, Russian, and English on every page and is usable on desktop and mobile. Project links currently supplied:
@@ -77,13 +79,16 @@ The five supplied project images are used in the project list: spacecraft detect
 | --- | --- | --- |
 | FR-01 | The site shall provide navigation between Home, Projects, and Interests pages. | Must |
 | FR-02 | The Home page shall show the approved profile photo, the label “3rd-year student,” and a concise overview. | Must |
-| FR-03 | The Interests page shall show the current placeholder interests: reading books, gaming, and going to the gym. | Must |
+| FR-03 | The Interests page shall provide shortcut links in the order Gaming, Reading, Sport that jump to matching sections. | Must |
 | FR-04 | The Projects page shall display all five supplied projects with concise descriptions based on their repositories. | Must |
 | FR-05 | Each project card shall link to its corresponding public GitHub repository. | Must |
 | FR-06 | The sidebar shall provide clickable Gmail, GitHub, and LinkedIn icons with accessible names and the supplied destinations. | Must |
 | FR-07 | A visitor shall be able to switch between Kazakh, Russian, and English from every main page. | Must |
 | FR-08 | The language switch shall keep the visitor on the corresponding page in the selected language. | Should |
 | FR-09 | The portfolio shall show a short privacy statement explaining that only selected public information is shared. | Should |
+| FR-10 | The Reading section shall show the three supplied book covers with each title beneath its cover. | Must |
+| FR-11 | The Gaming section shall show Deadlock, The Binding of Isaac: Repentance, and Barotrauma with their supplied images. | Must |
+| FR-12 | The Sport section shall list 34 pull-ups, a 70 kg bench press, and a 12 km run. | Must |
 
 ## Non-functional requirements
 
@@ -130,7 +135,9 @@ As a Kazakh-, Russian-, or English-speaking visitor, I want to choose my languag
 
 As a student, I want to find the owner's interests so I can decide whether we have topics in common.
 
-- **AC-08:** Given I open Interests, when I read the page, then I can find the current hobby placeholders: reading books, gaming, and going to the gym.
+- **AC-08:** Given I open Interests, when I select Gaming, Reading, or Sport in the shortcut list, then the page jumps to the matching section.
+- **AC-11:** Given I open the Reading section, when I browse its gallery, then I see the three supplied book covers with their titles below them.
+- **AC-12:** Given I open Interests, when I read Gaming and Sport, then I see the three named games and the three supplied sports achievements.
 
 ### US-06: Mobile visitor uses the portfolio
 
@@ -149,8 +156,7 @@ As a visitor using a phone, I want to navigate and read project cards comfortabl
 
 ## Open items to confirm with the student
 
-- KBTU major and previous school, and which education details may be published.
-- Confirm or replace the Interests page placeholder text; add any achievements, completed subjects, extracurricular activities, or future plans to include in the Home overview.
+- Any additional education details, achievements, completed subjects, extracurricular activities, or future plans the student wants in the Home overview.
 - Confirm the preferred profile-photo crop and that each project image is paired with the intended repository.
 - Confirm that each project description accurately reflects the student's contribution.
 - Confirm the Home / Projects / Interests structure and desktop/mobile treatment of the sidebar.

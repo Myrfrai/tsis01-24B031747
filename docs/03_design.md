@@ -22,7 +22,7 @@ Persistent sidebar
 - Gentle white background.
 - Vertical navigation panel on the left on desktop.
 - Centered near the top of the main area: profile photo, followed by the label **3rd-year student**.
-- Under the photo and label: a short personal overview. Use this area for approved education, course, achievement, and future-plan details required by the assignment.
+- Under the photo and label: a short personal overview that identifies the student as an Information Systems major at KBTU. Do not show the previous school.
 - Sidebar links: **Projects** and **Interests**.
 - At the bottom of the sidebar: clickable Gmail, GitHub, and LinkedIn icons. These represent the three contact links; they are not decorative diamonds.
 - Add a visible language selector to the sidebar so the required language switching is available on every page.
@@ -38,7 +38,10 @@ Persistent sidebar
 ### Interests page sketch
 
 - Keep the same page shell and navigation.
-- Initial placeholder copy: **Reading books, gaming, and going to the gym.** Confirm or replace this draft before launch.
+- Begin with a vertical shortcut list in this order: **Gaming**, **Reading**, **Sport**. Each link jumps to its section on the page.
+- Reading: display the supplied book covers with book titles beneath them.
+- Gaming: display the supplied images and names for Deadlock, The Binding of Isaac: Repentance, and Barotrauma.
+- Sport: list 34 pull-ups, a 70 kg bench press, and a 12 km run.
 
 ## UML diagrams
 
