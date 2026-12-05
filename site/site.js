@@ -5,6 +5,7 @@ const translations = {
     interestsTitle: "Даулет Ержанулы — Интересы",
     homeDescription: "Даулет Ержанулы — студент 3-го курса KBTU по специальности «Информационные системы».",
     projectsDescription: "Проекты Даулета Ержанулы в области машинного обучения и анализа данных.",
+    projectDetailDescription: "Подробная информация о проекте Даулета Ержанулы.",
     interestsDescription: "Интересы Даулета Ержанулы.",
     siteNavigation: "Навигация сайта",
     mainNavigation: "Основная навигация",
@@ -18,6 +19,11 @@ const translations = {
     overviewTitle: "Обо мне",
     overviewText: "Я студент 3-го курса KBTU по специальности «Информационные системы». Интересуюсь машинным обучением и практическими проектами. Я прошёл курс Data Science в Outpeer.kz и ищу стажировку на позицию ML Engineer. На сайте — мои проекты и интересы.",
     projectsHeading: "Проекты",
+    projectDetailPageTitle: "Подробности проекта",
+    projectDetailsCta: "Подробности проекта →",
+    backToProjects: "← Назад к проектам",
+    projectReadmeTitle: "Описание из README",
+    projectNotFound: "Проект не найден.",
     interestsHeading: "Интересы",
     readingHeading: "Прочитанные книги",
     gamingHeading: "Гейминг",
@@ -63,6 +69,7 @@ const translations = {
     interestsTitle: "Daulet Yerzhanuly — Interests",
     homeDescription: "Daulet Yerzhanuly is a third-year Information Systems student at KBTU.",
     projectsDescription: "Daulet Yerzhanuly's machine learning and data analysis projects.",
+    projectDetailDescription: "Project details from Daulet Yerzhanuly's portfolio.",
     interestsDescription: "Daulet Yerzhanuly's interests.",
     siteNavigation: "Site navigation",
     mainNavigation: "Main navigation",
@@ -76,6 +83,11 @@ const translations = {
     overviewTitle: "About me",
     overviewText: "I am a third-year Information Systems student at KBTU. I am interested in machine learning and practical projects. I completed the Data Science course at Outpeer.kz and am looking for an ML Engineer internship. This site presents my projects and interests.",
     projectsHeading: "Projects",
+    projectDetailPageTitle: "Project details",
+    projectDetailsCta: "Project details →",
+    backToProjects: "← Back to projects",
+    projectReadmeTitle: "README",
+    projectNotFound: "Project not found.",
     interestsHeading: "Interests",
     readingHeading: "Books I have read",
     gamingHeading: "Gaming",
@@ -121,6 +133,7 @@ const translations = {
     interestsTitle: "Даулет Ержанулы — Қызығушылықтар",
     homeDescription: "Даулет Ержанұлы — KBTU-дың Ақпараттық жүйелер мамандығындағы 3-курс студенті.",
     projectsDescription: "Даулет Ержанұлының машиналық оқыту және деректерді талдау жобалары.",
+    projectDetailDescription: "Даулет Ержанұлының жобасы туралы толық ақпарат.",
     interestsDescription: "Даулет Ержанұлының қызығушылықтары.",
     siteNavigation: "Сайт навигациясы",
     mainNavigation: "Негізгі навигация",
@@ -134,6 +147,11 @@ const translations = {
     overviewTitle: "Өзім туралы",
     overviewText: "Мен KBTU-дың Ақпараттық жүйелер мамандығында оқитын 3-курс студентімін. Машиналық оқытуға және практикалық жобаларға қызығамын. Outpeer.kz платформасында Data Science курсын аяқтадым және ML Engineer тағылымдамасын іздеп жүрмін. Бұл сайтта жобаларым мен қызығушылықтарым көрсетілген.",
     projectsHeading: "Жобалар",
+    projectDetailPageTitle: "Жоба туралы толық ақпарат",
+    projectDetailsCta: "Толық ақпарат →",
+    backToProjects: "← Жобаларға оралу",
+    projectReadmeTitle: "README сипаттамасы",
+    projectNotFound: "Жоба табылмады.",
     interestsHeading: "Қызығушылықтар",
     readingHeading: "Оқыған кітаптарым",
     gamingHeading: "Ойындар",
@@ -175,8 +193,15 @@ const translations = {
   }
 };
 
-const pageFiles = { home: "index.html", projects: "projects.html", interests: "interests.html" };
-const pageTitleKeys = { home: "homeTitle", projects: "projectsTitle", interests: "interestsTitle" };
+const pageFiles = { home: "index.html", projects: "projects.html", interests: "interests.html", projectDetail: "projects.html" };
+const pageTitleKeys = { home: "homeTitle", projects: "projectsTitle", interests: "interestsTitle", projectDetail: "projectDetailPageTitle" };
+const projectDetails = {
+  spacecraft: { titleKey: "spacecraftTitle", repository: "https://github.com/Myrfrai/spark2022-space-debris-detection" },
+  cifar: { titleKey: "cifarTitle", repository: "https://github.com/Myrfrai/cifar-10" },
+  insurance: { titleKey: "insuranceTitle", repository: "https://github.com/Myrfrai/medical_insurance_cost" },
+  clustering: { titleKey: "clustersTitle", repository: "https://github.com/Myrfrai/credit_card_clustering" },
+  movies: { titleKey: "moviesTitle", repository: "https://github.com/Myrfrai/RS_MovieLens100K" }
+};
 const pageMarkup = {
   home: `
     <main class="main-content home-content">
@@ -194,12 +219,20 @@ const pageMarkup = {
     <main class="main-content projects-content">
       <header class="page-heading"><h1 data-i18n="projectsHeading">Проекты</h1></header>
       <section class="project-list" aria-label="Проекты">
-        <article class="project-row"><div class="project-image"><img src="assets/spacecraft-detection.png" alt="Результат обнаружения космического объекта" data-i18n-alt="spacecraftAlt"></div><div class="project-copy"><h2 data-i18n="spacecraftTitle">Обнаружение космических объектов</h2><p data-i18n="spacecraftText">Модель YOLOv8 для обнаружения космических аппаратов на изображениях набора SPARK 2022.</p><a class="project-link" href="https://github.com/Myrfrai/spark2022-space-debris-detection" target="_blank" rel="noopener noreferrer" data-i18n="viewRepository">Открыть проект на GitHub</a></div></article>
-        <article class="project-row"><div class="project-image"><img src="assets/cifar10-classifier.png" alt="Классификация изображения лошади моделью CIFAR-10" data-i18n-alt="cifarAlt"></div><div class="project-copy"><h2 data-i18n="cifarTitle">Классификатор CIFAR-10</h2><p data-i18n="cifarText">Свёрточная нейронная сеть классифицирует изображения CIFAR-10; для демонстрации используется приложение Streamlit.</p><a class="project-link" href="https://github.com/Myrfrai/cifar-10" target="_blank" rel="noopener noreferrer" data-i18n="viewRepository">Открыть проект на GitHub</a></div></article>
-        <article class="project-row"><div class="project-image"><img src="assets/insurance-costs.png" alt="Распределение расходов на медицинское страхование" data-i18n-alt="insuranceAlt"></div><div class="project-copy"><h2 data-i18n="insuranceTitle">Прогноз стоимости медицинского страхования</h2><p data-i18n="insuranceText">Сравнение моделей регрессии для оценки расходов на медицинское страхование.</p><a class="project-link" href="https://github.com/Myrfrai/medical_insurance_cost" target="_blank" rel="noopener noreferrer" data-i18n="viewRepository">Открыть проект на GitHub</a></div></article>
-        <article class="project-row"><div class="project-image"><img src="assets/customer-clusters.png" alt="Кластеры клиентов в пространстве PCA" data-i18n-alt="clustersAlt"></div><div class="project-copy"><h2 data-i18n="clustersTitle">Кластеризация клиентов</h2><p data-i18n="clustersText">Группировка клиентов кредитных карт методом K-Means с предварительной обработкой данных и анализом PCA.</p><a class="project-link" href="https://github.com/Myrfrai/credit_card_clustering" target="_blank" rel="noopener noreferrer" data-i18n="viewRepository">Открыть проект на GitHub</a></div></article>
-        <article class="project-row"><div class="project-image"><img src="assets/movielens-recommendations.png" alt="Топ фильмов по количеству оценок" data-i18n-alt="moviesAlt"></div><div class="project-copy"><h2 data-i18n="moviesTitle">Система рекомендаций фильмов</h2><p data-i18n="moviesText">Рекомендации на основе популярности, содержания фильмов и совместной фильтрации на данных MovieLens 100K.</p><a class="project-link" href="https://github.com/Myrfrai/RS_MovieLens100K" target="_blank" rel="noopener noreferrer" data-i18n="viewRepository">Открыть проект на GitHub</a></div></article>
+        <a class="project-row project-card-link" href="projects.html?project=spacecraft" data-project-slug="spacecraft"><div class="project-image"><img src="assets/spacecraft-detection.png" alt="Результат обнаружения космического объекта" data-i18n-alt="spacecraftAlt"></div><div class="project-copy"><h2 data-i18n="spacecraftTitle">Обнаружение космических объектов</h2><p data-i18n="spacecraftText">Модель YOLOv8 для обнаружения космических аппаратов на изображениях набора SPARK 2022.</p><span class="project-link" data-i18n="projectDetailsCta">Подробности проекта →</span></div></a>
+        <a class="project-row project-card-link" href="projects.html?project=cifar" data-project-slug="cifar"><div class="project-image"><img src="assets/cifar10-classifier.png" alt="Классификация изображения лошади моделью CIFAR-10" data-i18n-alt="cifarAlt"></div><div class="project-copy"><h2 data-i18n="cifarTitle">Классификатор CIFAR-10</h2><p data-i18n="cifarText">Свёрточная нейронная сеть классифицирует изображения CIFAR-10; для демонстрации используется приложение Streamlit.</p><span class="project-link" data-i18n="projectDetailsCta">Подробности проекта →</span></div></a>
+        <a class="project-row project-card-link" href="projects.html?project=insurance" data-project-slug="insurance"><div class="project-image"><img src="assets/insurance-costs.png" alt="Распределение расходов на медицинское страхование" data-i18n-alt="insuranceAlt"></div><div class="project-copy"><h2 data-i18n="insuranceTitle">Прогноз стоимости медицинского страхования</h2><p data-i18n="insuranceText">Сравнение моделей регрессии для оценки расходов на медицинское страхование.</p><span class="project-link" data-i18n="projectDetailsCta">Подробности проекта →</span></div></a>
+        <a class="project-row project-card-link" href="projects.html?project=clustering" data-project-slug="clustering"><div class="project-image"><img src="assets/customer-clusters.png" alt="Кластеры клиентов в пространстве PCA" data-i18n-alt="clustersAlt"></div><div class="project-copy"><h2 data-i18n="clustersTitle">Кластеризация клиентов</h2><p data-i18n="clustersText">Группировка клиентов кредитных карт методом K-Means с предварительной обработкой данных и анализом PCA.</p><span class="project-link" data-i18n="projectDetailsCta">Подробности проекта →</span></div></a>
+        <a class="project-row project-card-link" href="projects.html?project=movies" data-project-slug="movies"><div class="project-image"><img src="assets/movielens-recommendations.png" alt="Топ фильмов по количеству оценок" data-i18n-alt="moviesAlt"></div><div class="project-copy"><h2 data-i18n="moviesTitle">Система рекомендаций фильмов</h2><p data-i18n="moviesText">Рекомендации на основе популярности, содержания фильмов и совместной фильтрации на данных MovieLens 100K.</p><span class="project-link" data-i18n="projectDetailsCta">Подробности проекта →</span></div></a>
       </section>
+    </main>`,
+  projectDetail: `
+    <main class="main-content project-detail-content">
+      <a class="back-to-projects route-link" href="projects.html" data-page="projects" data-i18n="backToProjects">← Назад к проектам</a>
+      <header class="page-heading project-detail-heading"><h1 data-project-title>Подробности проекта</h1></header>
+      <a class="project-detail-repository project-link" href="#" target="_blank" rel="noopener noreferrer" data-i18n="viewRepository">Открыть проект на GitHub</a>
+      <h2 class="readme-heading" data-i18n="projectReadmeTitle">Описание из README</h2>
+      <article class="readme-content" id="project-readme"></article>
     </main>`,
   interests: `
     <main class="main-content interests-content">
@@ -245,7 +278,15 @@ const pageMarkup = {
 let currentPage = "home";
 let currentLanguage = "ru";
 let pageKey = "homeTitle";
+let currentProjectSlug = null;
 const languageSelects = document.querySelectorAll(".language-select");
+
+function projectSlugFromLocation() {
+  const querySlug = new URLSearchParams(location.search).get("project");
+  const hashSlug = new URLSearchParams(location.hash.slice(1)).get("project");
+  const slug = querySlug || hashSlug || history.state?.project;
+  return Object.hasOwn(projectDetails, slug) ? slug : null;
+}
 
 function setLanguage(language) {
   const selected = translations[language] ? language : "ru";
@@ -269,6 +310,17 @@ function setLanguage(language) {
   });
 
   if (pageKey && dictionary[pageKey]) document.title = dictionary[pageKey];
+  if (currentPage === "projectDetail") {
+    const details = projectDetails[currentProjectSlug];
+    const title = details && dictionary[details.titleKey];
+    const heading = document.querySelector("[data-project-title]");
+    const repository = document.querySelector(".project-detail-repository");
+    if (title && heading) {
+      heading.textContent = title;
+      document.title = `${title} — ${dictionary.projectsHeading}`;
+    }
+    if (details && repository) repository.href = details.repository;
+  }
   const description = document.querySelector("meta[name='description'][data-meta-key]");
   if (description && dictionary[description.dataset.metaKey]) {
     description.content = dictionary[description.dataset.metaKey];
@@ -285,6 +337,7 @@ function pageFromPath(pathname) {
 }
 
 function pageFromLocation() {
+  if (projectSlugFromLocation()) return "projectDetail";
   const hashPage = location.hash.slice(1);
   if (pageMarkup[hashPage]) return hashPage;
   if (pageMarkup[history.state?.page]) return history.state.page;
@@ -292,15 +345,16 @@ function pageFromLocation() {
 }
 
 function updateActiveNavigation(page) {
+  const activePage = page === "projectDetail" ? "projects" : page;
   document.querySelectorAll(".main-nav a").forEach((link) => {
-    const active = pageFromPath(new URL(link.href, location.href).pathname) === page;
+    const active = pageFromPath(new URL(link.href, location.href).pathname) === activePage;
     link.classList.toggle("active", active);
     if (active) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
   });
 }
 
-function renderPageContent(page) {
+function renderPageContent(page, projectSlug = null) {
   const template = document.createElement("template");
   template.innerHTML = pageMarkup[page].trim();
   const nextMain = template.content.firstElementChild;
@@ -309,23 +363,36 @@ function renderPageContent(page) {
 
   currentMain.replaceWith(nextMain);
   currentPage = page;
+  currentProjectSlug = page === "projectDetail" ? projectSlug || projectSlugFromLocation() : null;
   pageKey = pageTitleKeys[page];
   const description = document.querySelector("meta[name='description'][data-meta-key]");
-  if (description) description.dataset.metaKey = `${page}Description`;
+  if (description) description.dataset.metaKey = page === "projectDetail" ? "projectDetailDescription" : `${page}Description`;
+  if (page === "projectDetail") {
+    const readme = nextMain.querySelector("#project-readme");
+    const details = projectDetails[currentProjectSlug];
+    const repository = nextMain.querySelector(".project-detail-repository");
+    if (details && readme && window.projectReadmes?.[currentProjectSlug]) {
+      readme.innerHTML = window.projectReadmes[currentProjectSlug];
+      repository.href = details.repository;
+    } else if (readme) {
+      readme.textContent = translations[currentLanguage].projectNotFound;
+    }
+  }
   updateActiveNavigation(page);
 }
 
-function navigateTo(page, updateHistory = true) {
-  if (!pageMarkup[page] || page === currentPage) return;
+function navigateTo(page, updateHistory = true, projectSlug = null) {
+  const nextProjectSlug = page === "projectDetail" ? projectSlug || projectSlugFromLocation() : null;
+  if (!pageMarkup[page] || (page === currentPage && (page !== "projectDetail" || nextProjectSlug === currentProjectSlug))) return;
   if (updateHistory) {
     const destination = location.protocol === "file:"
-      ? `#${page}`
-      : new URL(pageFiles[page], location.href).pathname;
-    history.pushState({ page }, "", destination);
+      ? page === "projectDetail" ? `#project=${encodeURIComponent(nextProjectSlug)}` : `#${page}`
+      : page === "projectDetail" ? `${new URL(pageFiles.projects, location.href).pathname}?project=${encodeURIComponent(nextProjectSlug)}` : new URL(pageFiles[page], location.href).pathname;
+    history.pushState({ page, project: nextProjectSlug }, "", destination);
   }
 
   const update = () => {
-    renderPageContent(page);
+    renderPageContent(page, nextProjectSlug);
     setLanguage(currentLanguage);
     window.scrollTo(0, 0);
   };
@@ -335,8 +402,15 @@ function navigateTo(page, updateHistory = true) {
 }
 
 document.addEventListener("click", (event) => {
-  const link = event.target.closest(".main-nav a");
-  if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  const projectCard = event.target.closest(".project-card-link");
+  if (projectCard) {
+    event.preventDefault();
+    navigateTo("projectDetail", true, projectCard.dataset.projectSlug);
+    return;
+  }
+  const link = event.target.closest(".main-nav a, .route-link");
+  if (!link) return;
   const page = pageFromPath(new URL(link.href, location.href).pathname);
   if (!pageMarkup[page]) return;
   event.preventDefault();
@@ -345,14 +419,16 @@ document.addEventListener("click", (event) => {
 
 window.addEventListener("popstate", () => {
   const page = pageFromLocation();
-  if (page !== currentPage) navigateTo(page, false);
+  const projectSlug = projectSlugFromLocation();
+  if (page !== currentPage || (page === "projectDetail" && projectSlug !== currentProjectSlug)) navigateTo(page, false, projectSlug);
 });
 
 let savedLanguage = "ru";
 try { savedLanguage = localStorage.getItem("portfolio-language") || "ru"; } catch {}
+currentProjectSlug = projectSlugFromLocation();
 currentPage = pageFromLocation();
 pageKey = pageTitleKeys[currentPage];
-if (currentPage !== pageFromPath(location.pathname)) renderPageContent(currentPage);
+if (currentPage !== pageFromPath(location.pathname)) renderPageContent(currentPage, currentProjectSlug);
 try {
   setLanguage(savedLanguage);
 } finally {

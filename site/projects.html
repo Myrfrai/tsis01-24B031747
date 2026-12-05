@@ -16,6 +16,9 @@
           const file = location.pathname.split("/").pop();
           const pageForFile = file === "projects.html" ? "projects" : file === "interests.html" ? "interests" : "home";
           const route = location.hash.slice(1);
+          if (new URLSearchParams(location.search).has("project") || new URLSearchParams(route).has("project")) {
+            document.documentElement.classList.add("route-pending");
+          }
           if (["home", "projects", "interests"].includes(route) && route !== pageForFile) {
             document.documentElement.classList.add("route-pending");
           }
@@ -23,6 +26,7 @@
       })();
     </script>
     <link rel="stylesheet" href="styles.css">
+    <script src="project-readmes.js" defer></script>
     <script src="site.js" defer></script>
   </head>
   <body>
@@ -58,26 +62,26 @@
           <h1 data-i18n="projectsHeading">Проекты</h1>
         </header>
         <section class="project-list" aria-label="Проекты">
-          <article class="project-row">
+          <a class="project-row project-card-link" href="projects.html?project=spacecraft" data-project-slug="spacecraft">
             <div class="project-image"><img src="assets/spacecraft-detection.png" alt="Результат обнаружения космического объекта" data-i18n-alt="spacecraftAlt"></div>
-            <div class="project-copy"><h2 data-i18n="spacecraftTitle">Обнаружение космических объектов</h2><p data-i18n="spacecraftText">Модель YOLOv8 для обнаружения космических аппаратов на изображениях набора SPARK 2022.</p><a class="project-link" href="https://github.com/Myrfrai/spark2022-space-debris-detection" target="_blank" rel="noopener noreferrer" data-i18n="viewRepository">Открыть проект на GitHub</a></div>
-          </article>
-          <article class="project-row">
+            <div class="project-copy"><h2 data-i18n="spacecraftTitle">Обнаружение космических объектов</h2><p data-i18n="spacecraftText">Модель YOLOv8 для обнаружения космических аппаратов на изображениях набора SPARK 2022.</p><span class="project-link" data-i18n="projectDetailsCta">Подробности проекта →</span></div>
+          </a>
+          <a class="project-row project-card-link" href="projects.html?project=cifar" data-project-slug="cifar">
             <div class="project-image"><img src="assets/cifar10-classifier.png" alt="Классификация изображения лошади моделью CIFAR-10" data-i18n-alt="cifarAlt"></div>
-            <div class="project-copy"><h2 data-i18n="cifarTitle">Классификатор CIFAR-10</h2><p data-i18n="cifarText">Свёрточная нейронная сеть классифицирует изображения CIFAR-10; для демонстрации используется приложение Streamlit.</p><a class="project-link" href="https://github.com/Myrfrai/cifar-10" target="_blank" rel="noopener noreferrer" data-i18n="viewRepository">Открыть проект на GitHub</a></div>
-          </article>
-          <article class="project-row">
+            <div class="project-copy"><h2 data-i18n="cifarTitle">Классификатор CIFAR-10</h2><p data-i18n="cifarText">Свёрточная нейронная сеть классифицирует изображения CIFAR-10; для демонстрации используется приложение Streamlit.</p><span class="project-link" data-i18n="projectDetailsCta">Подробности проекта →</span></div>
+          </a>
+          <a class="project-row project-card-link" href="projects.html?project=insurance" data-project-slug="insurance">
             <div class="project-image"><img src="assets/insurance-costs.png" alt="Распределение расходов на медицинское страхование" data-i18n-alt="insuranceAlt"></div>
-            <div class="project-copy"><h2 data-i18n="insuranceTitle">Прогноз стоимости медицинского страхования</h2><p data-i18n="insuranceText">Сравнение моделей регрессии для оценки расходов на медицинское страхование.</p><a class="project-link" href="https://github.com/Myrfrai/medical_insurance_cost" target="_blank" rel="noopener noreferrer" data-i18n="viewRepository">Открыть проект на GitHub</a></div>
-          </article>
-          <article class="project-row">
+            <div class="project-copy"><h2 data-i18n="insuranceTitle">Прогноз стоимости медицинского страхования</h2><p data-i18n="insuranceText">Сравнение моделей регрессии для оценки расходов на медицинское страхование.</p><span class="project-link" data-i18n="projectDetailsCta">Подробности проекта →</span></div>
+          </a>
+          <a class="project-row project-card-link" href="projects.html?project=clustering" data-project-slug="clustering">
             <div class="project-image"><img src="assets/customer-clusters.png" alt="Кластеры клиентов в пространстве PCA" data-i18n-alt="clustersAlt"></div>
-            <div class="project-copy"><h2 data-i18n="clustersTitle">Кластеризация клиентов</h2><p data-i18n="clustersText">Группировка клиентов кредитных карт методом K-Means с предварительной обработкой данных и анализом PCA.</p><a class="project-link" href="https://github.com/Myrfrai/credit_card_clustering" target="_blank" rel="noopener noreferrer" data-i18n="viewRepository">Открыть проект на GitHub</a></div>
-          </article>
-          <article class="project-row">
+            <div class="project-copy"><h2 data-i18n="clustersTitle">Кластеризация клиентов</h2><p data-i18n="clustersText">Группировка клиентов кредитных карт методом K-Means с предварительной обработкой данных и анализом PCA.</p><span class="project-link" data-i18n="projectDetailsCta">Подробности проекта →</span></div>
+          </a>
+          <a class="project-row project-card-link" href="projects.html?project=movies" data-project-slug="movies">
             <div class="project-image"><img src="assets/movielens-recommendations.png" alt="Топ фильмов по количеству оценок" data-i18n-alt="moviesAlt"></div>
-            <div class="project-copy"><h2 data-i18n="moviesTitle">Система рекомендаций фильмов</h2><p data-i18n="moviesText">Рекомендации на основе популярности, содержания фильмов и совместной фильтрации на данных MovieLens 100K.</p><a class="project-link" href="https://github.com/Myrfrai/RS_MovieLens100K" target="_blank" rel="noopener noreferrer" data-i18n="viewRepository">Открыть проект на GitHub</a></div>
-          </article>
+            <div class="project-copy"><h2 data-i18n="moviesTitle">Система рекомендаций фильмов</h2><p data-i18n="moviesText">Рекомендации на основе популярности, содержания фильмов и совместной фильтрации на данных MovieLens 100K.</p><span class="project-link" data-i18n="projectDetailsCta">Подробности проекта →</span></div>
+          </a>
         </section>
       </main>
       <aside class="right-panel" aria-hidden="true"></aside>
