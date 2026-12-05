@@ -16,11 +16,12 @@ const translations = {
     languageLabel: "Язык",
     studentLabel: "Студент 3-го курса",
     profileAlt: "Фото Даулета Ержанулы",
+    profileName: "Даулет Ержанулы",
     overviewTitle: "Обо мне",
     overviewIntroLead: "Меня зовут ",
     overviewName: "Даулет Ержанулы",
     overviewIntroMiddle: ". Я студент 3-го курса ",
-    overviewUniversity: "KBTU",
+    overviewUniversity: "КБТУ",
     overviewMajorLead: " по специальности ",
     overviewMajor: "«Информационные системы»",
     overviewIntroTail: ". Развиваюсь в направлении машинного обучения и анализа данных.",
@@ -112,6 +113,7 @@ const translations = {
     languageLabel: "Language",
     studentLabel: "3rd-year student",
     profileAlt: "Photo of Daulet Yerzhanuly",
+    profileName: "Daulet Yerzhanuly",
     overviewTitle: "About me",
     overviewIntroLead: "My name is ",
     overviewName: "Daulet Yerzhanuly",
@@ -209,10 +211,11 @@ const translations = {
     studentLabel: "3-курс студенті",
     profileAlt: "Даулет Ержанулының фотосы",
     overviewTitle: "Өзім туралы",
-    overviewIntroLead: "Менің атым — ",
-    overviewName: "Даулет Ержанулы",
+    profileName: "Дәулет Ержанұлы",
+    overviewIntroLead: "Менің атым - ",
+    overviewName: "Дәулет Ержанұлы",
     overviewIntroMiddle: ". ",
-    overviewUniversity: "KBTU",
+    overviewUniversity: "ҚБТУ",
     overviewMajorLead: " университетінде ",
     overviewMajor: "Ақпараттық жүйелер",
     overviewIntroTail: " мамандығы бойынша 3-курста оқимын. Машиналық оқыту мен деректерді талдау бағытын дамытып жүрмін.",
@@ -304,7 +307,7 @@ const pageMarkup = {
       <section class="profile" aria-labelledby="profile-name">
         <img class="profile-photo" src="assets/profile.jpg" alt="Фото Даулета Ержанулы" data-i18n-alt="profileAlt">
         <p class="student-label" data-i18n="studentLabel">Студент 3-го курса</p>
-        <h1 id="profile-name">Daulet Yerzhanuly</h1>
+        <h1 id="profile-name" data-i18n="profileName">Daulet Yerzhanuly</h1>
         <div class="overview">
           <h2 data-i18n="overviewTitle">Обо мне</h2>
           <p><span data-i18n="overviewIntroLead">Меня зовут </span><strong data-i18n="overviewName">Даулет Ержанулы</strong><span data-i18n="overviewIntroMiddle">. Я студент 3-го курса </span><strong data-i18n="overviewUniversity">KBTU</strong><span data-i18n="overviewMajorLead"> по специальности </span><strong data-i18n="overviewMajor">«Информационные системы»</strong><span data-i18n="overviewIntroTail">. Развиваюсь в направлении машинного обучения и анализа данных.</span></p>
