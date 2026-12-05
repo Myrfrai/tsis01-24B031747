@@ -421,6 +421,13 @@ function setLanguage(language) {
     }
     if (details && repository) repository.href = details.repository;
   }
+  const readme = document.querySelector("#project-readme");
+  const readmeDetails = projectDetails[currentProjectSlug];
+  if (readme && readmeDetails) {
+    readme.innerHTML = window.projectReadmesLocalized?.[selected]?.[currentProjectSlug]
+      || window.projectReadmes?.[currentProjectSlug]
+      || dictionary.projectNotFound;
+  }
   const description = document.querySelector("meta[name='description'][data-meta-key]");
   if (description && dictionary[description.dataset.metaKey]) {
     description.content = dictionary[description.dataset.metaKey];
