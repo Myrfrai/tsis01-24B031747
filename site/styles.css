@@ -1,7 +1,7 @@
 :root {
   color-scheme: light;
-  --background: #fff;
-  --surface: #fff;
+  --background: #FFE4B5;
+  --surface: #FFE4B5;
   --text: #242424;
   --muted: #737373;
   --line: #ececec;
@@ -11,7 +11,17 @@
 
 * { box-sizing: border-box; }
 
-html { min-width: 320px; background: var(--background); }
+html {
+  min-width: 320px;
+  background: var(--background);
+  scrollbar-gutter: stable;
+}
+
+@supports not (scrollbar-gutter: stable) {
+  @media (min-width: 761px) {
+    html { overflow-y: scroll; }
+  }
+}
 html.i18n-pending body,
 html.route-pending body { visibility: hidden; }
 
@@ -25,14 +35,23 @@ body {
 
 a { color: inherit; }
 
-.layout { min-height: 100vh; }
+.layout {
+  display: grid;
+  width: min(100%, 1320px);
+  min-height: 100vh;
+  grid-template-columns: 256px minmax(0, 1fr) 256px;
+  margin-inline: auto;
+}
 
 .sidebar {
-  position: fixed;
-  inset: 0 auto 0 0;
+  grid-column: 1;
+  position: sticky;
+  top: 0;
+  align-self: start;
   z-index: 2;
   display: flex;
-  width: 226px;
+  width: auto;
+  height: 100vh;
   flex-direction: column;
   padding: 34px 22px 26px;
   border-right: 1px solid var(--line);
@@ -43,7 +62,7 @@ a { color: inherit; }
   position: absolute;
   top: calc(50% - 42px);
   right: 22px;
-  left: 22px;
+  left: 62px;
   display: grid;
   gap: 8px;
   transform: translateY(-50%);
@@ -62,15 +81,18 @@ a { color: inherit; }
 .nav-link:hover, .nav-link.active { color: var(--accent); background: var(--accent-soft); }
 
 .language-control {
-  display: grid;
-  gap: 5px;
-  margin: auto 8px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: auto 0 14px 40px;
   color: var(--muted);
   font-size: .8rem;
 }
 
 .language-select {
   width: 100%;
+  min-width: 0;
   padding: 8px 9px;
   border: 1px solid var(--line);
   border-radius: 6px;
@@ -80,7 +102,7 @@ a { color: inherit; }
   font-size: .9rem;
 }
 
-.social-links { display: flex; align-items: center; gap: 17px; padding: 0 8px; }
+.social-links { display: flex; align-items: center; justify-content: center; gap: 17px; padding: 0; }
 
 .social-link {
   display: grid;
@@ -96,11 +118,24 @@ a { color: inherit; }
 .github { color: #222; }
 
 .main-content {
+  grid-column: 2;
   view-transition-name: page-content;
-  width: calc(100% - 226px);
+  width: auto;
+  min-width: 0;
   min-height: 100vh;
-  margin-left: 226px;
-  padding: 54px clamp(28px, 7vw, 96px) 28px;
+  margin-left: 0;
+  background: #fff;
+  padding: 54px clamp(28px, 4vw, 64px) 28px;
+}
+
+.right-panel {
+  position: sticky;
+  top: 0;
+  grid-column: 3;
+  align-self: start;
+  height: 100vh;
+  border-left: 1px solid var(--line);
+  background: var(--surface);
 }
 
 ::view-transition-old(page-content),
@@ -161,14 +196,12 @@ a { color: inherit; }
 
 .project-image {
   display: grid;
-  height: 142px;
-  overflow: hidden;
+  min-height: 0;
   place-items: center;
-  border-radius: 5px;
-  background: var(--accent-soft);
+  background: transparent;
 }
 
-.project-image img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.project-image img { display: block; width: 100%; height: auto; max-height: 260px; border-radius: 5px; object-fit: contain; }
 .project-copy h2 { margin: 0 0 5px; font-size: 1.12rem; font-weight: 620; line-height: 1.35; }
 .project-copy p { margin: 0 0 9px; color: #626262; font-size: .93rem; }
 .project-link { color: var(--accent); font-size: .88rem; font-weight: 550; text-decoration: none; }
@@ -184,15 +217,28 @@ a { color: inherit; }
 .interest-item { margin: 0; text-align: center; }
 .interest-item img { display: block; width: min(100%, 190px); height: 250px; margin: 0 auto; border-radius: 5px; background: #f6f6f6; object-fit: contain; }
 .interest-item figcaption { display: grid; gap: 3px; margin-top: 10px; font-size: .92rem; font-weight: 550; line-height: 1.4; }
-.sport-list { display: grid; width: fit-content; gap: 8px; margin: 0; padding-left: 20px; color: #4f4f4f; }
+.course-list { display: grid; width: min(100%, 980px); gap: 18px; }
+.course-card { display: grid; grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); gap: 24px; align-items: center; min-height: 190px; padding: 14px; border: 1px solid var(--line); border-radius: 9px; background: #fff; }
+.course-image { display: grid; height: 164px; overflow: hidden; place-items: center; border-radius: 5px; background: #f7f7f7; }
+.course-image img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.course-copy h3 { margin: 0 0 7px; font-size: 1.08rem; font-weight: 620; line-height: 1.4; }
+.course-copy p { margin: 0; color: #626262; font-size: .93rem; }
 
 a:focus-visible, select:focus-visible { outline: 3px solid #8e9aff; outline-offset: 3px; }
 
-@media (max-width: 760px) {
+@media (min-width: 1025px) and (max-width: 1120px) {
+  .main-content { padding-right: 28px; padding-left: 28px; }
+  .project-row { grid-template-columns: minmax(170px, 210px) minmax(0, 1fr); }
+}
+
+@media (max-width: 1024px) {
+  .layout { width: 100%; grid-template-columns: minmax(0, 1fr); }
+
   .sidebar {
     position: sticky;
     inset: auto;
     display: grid;
+    height: auto;
     width: 100%;
     grid-template-columns: minmax(0, 1fr) auto;
     grid-template-areas: "language language" "navigation contacts";
@@ -204,6 +250,7 @@ a:focus-visible, select:focus-visible { outline: 3px solid #8e9aff; outline-offs
     border-bottom: 1px solid var(--line);
   }
 
+  .right-panel { display: none; }
   .main-nav { position: static; grid-area: navigation; display: flex; flex-wrap: wrap; gap: 3px; transform: none; }
   .nav-link { padding: 7px 9px; font-size: .92rem; }
   .language-control { position: static; grid-area: language; display: flex; align-items: center; justify-self: end; gap: 7px; margin: 0; }
@@ -211,14 +258,17 @@ a:focus-visible, select:focus-visible { outline: 3px solid #8e9aff; outline-offs
   .social-links { position: static; grid-area: contacts; justify-self: end; gap: 11px; padding: 0; }
   .social-link { width: 26px; height: 26px; }
   .social-link svg { width: 21px; height: 21px; }
-  .main-content { width: 100%; min-height: calc(100vh - 115px); margin-left: 0; padding: 34px 20px 22px; }
+  .main-content { grid-column: 1; width: 100%; min-height: calc(100vh - 115px); margin-left: 0; padding: 34px 20px 22px; }
   .home-content { min-height: calc(100vh - 115px); }
   .profile-photo { width: 150px; height: 150px; }
   .overview { margin-top: 34px; }
   .page-heading { margin-bottom: 22px; }
   .project-row { grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 12px; }
-  .project-image { height: clamp(150px, 48vw, 260px); }
+  .project-image { height: auto; }
   .project-copy { padding: 0 3px 4px; }
+  .course-card { grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 12px; }
+  .course-image { height: clamp(160px, 48vw, 260px); }
+  .course-copy { padding: 0 3px 4px; }
 }
 
 @media (max-width: 420px) {

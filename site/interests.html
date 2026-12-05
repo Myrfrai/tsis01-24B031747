@@ -34,8 +34,7 @@
           <a class="nav-link active" href="interests.html" aria-current="page" data-i18n="navInterests">Интересы</a>
         </nav>
         <label class="language-control">
-          <span data-i18n="languageLabel">Язык</span>
-          <select class="language-select">
+          <select class="language-select" aria-label="Язык" data-i18n-aria="languageLabel">
             <option value="kk">Қазақша</option>
             <option value="ru">Русский</option>
             <option value="en">English</option>
@@ -56,13 +55,6 @@
 
       <main class="main-content interests-content">
         <header class="page-heading"><h1 data-i18n="interestsHeading">Интересы</h1></header>
-        <nav class="interest-shortcuts" aria-label="Быстрые переходы" data-i18n-aria="interestShortcutsAria">
-          <ul>
-            <li><a href="#gaming" data-i18n="gamingShortcut">Gaming</a></li>
-            <li><a href="#reading" data-i18n="readingShortcut">Reading</a></li>
-            <li><a href="#sport" data-i18n="sportShortcut">Sport</a></li>
-          </ul>
-        </nav>
         <div class="interest-sections">
           <section class="interest-section" id="reading" aria-labelledby="reading-heading">
             <h2 id="reading-heading" data-i18n="readingHeading">Прочитанные книги</h2>
@@ -100,16 +92,26 @@
             </div>
           </section>
 
-          <section class="interest-section" id="sport" aria-labelledby="sport-heading">
-            <h2 id="sport-heading" data-i18n="sportHeading">Спорт</h2>
-            <ul class="sport-list">
-              <li data-i18n="pullups">34 подтягивания</li>
-              <li data-i18n="benchPress">Жим лёжа — 70 кг</li>
-              <li data-i18n="running">Бег — 12 км за один раз</li>
-            </ul>
+          <section class="interest-section" id="courses" aria-labelledby="courses-heading">
+            <h2 id="courses-heading" data-i18n="coursesHeading">Пройденные курсы</h2>
+            <div class="course-list">
+              <article class="course-card">
+                <a class="course-image" href="assets/certificate-data-science.png" target="_blank" rel="noopener noreferrer"><img src="assets/certificate-data-science.png" alt="Сертификат о прохождении курса Data Science от Outpeer.kz" data-i18n-alt="dataScienceCertificateAlt"></a>
+                <div class="course-copy"><h3 data-i18n="dataScienceCourseTitle">Data Science</h3><p data-i18n="dataScienceCourseText">Курс Outpeer.kz: 26 недель, 6 модулей и 156 часов. Завершён в декабре 2025 года.</p></div>
+              </article>
+              <article class="course-card">
+                <a class="course-image" href="assets/certificate-python-generation.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/certificate-python-generation.jpg" alt="Сертификат Stepik с отличием за курс «Поколение Python: курс для начинающих»" data-i18n-alt="pythonCertificateAlt"></a>
+                <div class="course-copy"><h3 data-i18n="pythonCourseTitle">«Поколение Python»: курс для начинающих</h3><p data-i18n="pythonCourseText">Stepik.org · сертификат с отличием · результат 78% · 5 августа 2021 года.</p></div>
+              </article>
+              <article class="course-card">
+                <a class="course-image" href="assets/certificate-media-literacy.png" target="_blank" rel="noopener noreferrer"><img src="assets/certificate-media-literacy.png" alt="Сертификат участника презентации по медиаграмотности в KBTU" data-i18n-alt="mediaLiteracyCertificateAlt"></a>
+                <div class="course-copy"><h3 data-i18n="mediaLiteracyCourseTitle">Медиаграмотность и дезинформация в сети</h3><p data-i18n="mediaLiteracyCourseText">Участие в презентации в KBTU как итоговом проекте тренинга Navigating Online Media and Disinformation от American Councils.</p></div>
+              </article>
+            </div>
           </section>
         </div>
       </main>
+      <aside class="right-panel" aria-hidden="true"></aside>
     </div>
   </body>
 </html>

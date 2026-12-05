@@ -19,13 +19,9 @@ const translations = {
     overviewText: "Я студент 3-го курса KBTU по специальности «Информационные системы». Интересуюсь машинным обучением и практическими проектами. Я прошёл курс Data Science в Outpeer.kz и ищу стажировку на позицию ML Engineer. На сайте — мои проекты и интересы.",
     projectsHeading: "Проекты",
     interestsHeading: "Интересы",
-    interestShortcutsAria: "Быстрые переходы по разделам интересов",
-    gamingShortcut: "Гейминг",
-    readingShortcut: "Книги",
-    sportShortcut: "Спорт",
     readingHeading: "Прочитанные книги",
     gamingHeading: "Гейминг",
-    sportHeading: "Спорт",
+    coursesHeading: "Пройденные курсы",
     cuckoosAlt: "Обложка книги One Flew Over the Cuckoo's Nest",
     cuckoosTitle: "One Flew Over the Cuckoo's Nest",
     book1984Alt: "Обложка книги 1984",
@@ -35,9 +31,15 @@ const translations = {
     deadlockAlt: "Обложка игры Deadlock",
     isaacAlt: "Обложка игры The Binding of Isaac: Repentance",
     barotraumaAlt: "Обложка игры Barotrauma",
-    pullups: "34 подтягивания",
-    benchPress: "Жим лёжа — 70 кг",
-    running: "Бег — 12 км за один раз",
+    dataScienceCertificateAlt: "Сертификат о прохождении курса Data Science от Outpeer.kz",
+    dataScienceCourseTitle: "Data Science",
+    dataScienceCourseText: "Курс Outpeer.kz: 26 недель, 6 модулей и 156 часов. Завершён в декабре 2025 года.",
+    pythonCertificateAlt: "Сертификат Stepik с отличием за курс «Поколение Python: курс для начинающих»",
+    pythonCourseTitle: "«Поколение Python»: курс для начинающих",
+    pythonCourseText: "Stepik.org · сертификат с отличием · результат 78% · 5 августа 2021 года.",
+    mediaLiteracyCertificateAlt: "Сертификат участника презентации по медиаграмотности в KBTU",
+    mediaLiteracyCourseTitle: "Медиаграмотность и дезинформация в сети",
+    mediaLiteracyCourseText: "Участие в презентации в KBTU как итоговом проекте тренинга Navigating Online Media and Disinformation от American Councils.",
     spacecraftAlt: "Результат обнаружения космического объекта",
     spacecraftTitle: "Обнаружение космических объектов",
     spacecraftText: "Модель YOLOv8 для обнаружения космических аппаратов на изображениях набора SPARK 2022.",
@@ -75,13 +77,9 @@ const translations = {
     overviewText: "I am a third-year Information Systems student at KBTU. I am interested in machine learning and practical projects. I completed the Data Science course at Outpeer.kz and am looking for an ML Engineer internship. This site presents my projects and interests.",
     projectsHeading: "Projects",
     interestsHeading: "Interests",
-    interestShortcutsAria: "Quick links to interest sections",
-    gamingShortcut: "Gaming",
-    readingShortcut: "Reading",
-    sportShortcut: "Sport",
     readingHeading: "Books I have read",
     gamingHeading: "Gaming",
-    sportHeading: "Sport",
+    coursesHeading: "Completed courses",
     cuckoosAlt: "Cover of One Flew Over the Cuckoo's Nest",
     cuckoosTitle: "One Flew Over the Cuckoo's Nest",
     book1984Alt: "Cover of 1984",
@@ -91,9 +89,15 @@ const translations = {
     deadlockAlt: "Deadlock game cover",
     isaacAlt: "The Binding of Isaac: Repentance game cover",
     barotraumaAlt: "Barotrauma game cover",
-    pullups: "34 pull-ups",
-    benchPress: "Bench press — 70 kg",
-    running: "12 km in one run",
+    dataScienceCertificateAlt: "Outpeer.kz Data Science course completion certificate",
+    dataScienceCourseTitle: "Data Science",
+    dataScienceCourseText: "Outpeer.kz course: 26 weeks, 6 modules, and 156 hours. Completed in December 2025.",
+    pythonCertificateAlt: "Stepik certificate with distinction for the Python Generation beginner course",
+    pythonCourseTitle: "Python Generation: Beginner Course",
+    pythonCourseText: "Stepik.org · certificate with distinction · score 78% · August 5, 2021.",
+    mediaLiteracyCertificateAlt: "Certificate for participating in a media literacy presentation at KBTU",
+    mediaLiteracyCourseTitle: "Navigating Online Media and Disinformation",
+    mediaLiteracyCourseText: "Participated in a KBTU media literacy presentation as a follow-up project for the American Councils training.",
     spacecraftAlt: "Space object detection result",
     spacecraftTitle: "Spacecraft detection",
     spacecraftText: "A YOLOv8 model for detecting spacecraft in images from the SPARK 2022 dataset.",
@@ -131,13 +135,9 @@ const translations = {
     overviewText: "Мен KBTU-дың Ақпараттық жүйелер мамандығында оқитын 3-курс студентімін. Машиналық оқытуға және практикалық жобаларға қызығамын. Outpeer.kz платформасында Data Science курсын аяқтадым және ML Engineer тағылымдамасын іздеп жүрмін. Бұл сайтта жобаларым мен қызығушылықтарым көрсетілген.",
     projectsHeading: "Жобалар",
     interestsHeading: "Қызығушылықтар",
-    interestShortcutsAria: "Қызығушылық бөлімдеріне жылдам өту",
-    gamingShortcut: "Ойындар",
-    readingShortcut: "Кітаптар",
-    sportShortcut: "Спорт",
     readingHeading: "Оқыған кітаптарым",
     gamingHeading: "Ойындар",
-    sportHeading: "Спорт",
+    coursesHeading: "Аяқталған курстар",
     cuckoosAlt: "One Flew Over the Cuckoo's Nest кітабының мұқабасы",
     cuckoosTitle: "One Flew Over the Cuckoo's Nest",
     book1984Alt: "1984 кітабының мұқабасы",
@@ -147,9 +147,15 @@ const translations = {
     deadlockAlt: "Deadlock ойынының мұқабасы",
     isaacAlt: "The Binding of Isaac: Repentance ойынының мұқабасы",
     barotraumaAlt: "Barotrauma ойынының мұқабасы",
-    pullups: "34 рет тартылу",
-    benchPress: "Жатып сығымдау — 70 кг",
-    running: "Бір ретте 12 км жүгіру",
+    dataScienceCertificateAlt: "Outpeer.kz Data Science курсын аяқтау сертификаты",
+    dataScienceCourseTitle: "Data Science",
+    dataScienceCourseText: "Outpeer.kz курсы: 26 апта, 6 модуль және 156 сағат. 2025 жылғы желтоқсанда аяқталды.",
+    pythonCertificateAlt: "«Python буыны: жаңадан бастаушыларға арналған курс» бойынша Stepik-тің үздік сертификаты",
+    pythonCourseTitle: "«Python буыны»: жаңадан бастаушыларға арналған курс",
+    pythonCourseText: "Stepik.org · үздік сертификат · нәтиже 78% · 2021 жылғы 5 тамыз.",
+    mediaLiteracyCertificateAlt: "KBTU-дағы медиасауаттылық презентациясына қатысу сертификаты",
+    mediaLiteracyCourseTitle: "Онлайн медиа және дезинформация",
+    mediaLiteracyCourseText: "American Councils ұйымдастырған Navigating Online Media and Disinformation тренингінің қорытынды жобасы ретінде KBTU презентациясына қатысты.",
     spacecraftAlt: "Ғарыш нысанын анықтау нәтижесі",
     spacecraftTitle: "Ғарыш аппараттарын анықтау",
     spacecraftText: "SPARK 2022 деректер жинағындағы суреттерден ғарыш аппараттарын анықтауға арналған YOLOv8 моделі.",
@@ -198,9 +204,6 @@ const pageMarkup = {
   interests: `
     <main class="main-content interests-content">
       <header class="page-heading"><h1 data-i18n="interestsHeading">Интересы</h1></header>
-      <nav class="interest-shortcuts" aria-label="Быстрые переходы" data-i18n-aria="interestShortcutsAria">
-        <ul><li><a href="#gaming" data-i18n="gamingShortcut">Гейминг</a></li><li><a href="#reading" data-i18n="readingShortcut">Книги</a></li><li><a href="#sport" data-i18n="sportShortcut">Спорт</a></li></ul>
-      </nav>
       <div class="interest-sections">
         <section class="interest-section" id="reading" aria-labelledby="reading-heading">
           <h2 id="reading-heading" data-i18n="readingHeading">Прочитанные книги</h2>
@@ -218,9 +221,22 @@ const pageMarkup = {
             <figure class="interest-item"><img src="assets/game-barotrauma.png" alt="Обложка игры Barotrauma" data-i18n-alt="barotraumaAlt"><figcaption>Barotrauma</figcaption></figure>
           </div>
         </section>
-        <section class="interest-section" id="sport" aria-labelledby="sport-heading">
-          <h2 id="sport-heading" data-i18n="sportHeading">Спорт</h2>
-          <ul class="sport-list"><li data-i18n="pullups">34 подтягивания</li><li data-i18n="benchPress">Жим лёжа — 70 кг</li><li data-i18n="running">Бег — 12 км за один раз</li></ul>
+        <section class="interest-section" id="courses" aria-labelledby="courses-heading">
+          <h2 id="courses-heading" data-i18n="coursesHeading">Пройденные курсы</h2>
+          <div class="course-list">
+            <article class="course-card">
+              <a class="course-image" href="assets/certificate-data-science.png" target="_blank" rel="noopener noreferrer"><img src="assets/certificate-data-science.png" alt="Сертификат о прохождении курса Data Science от Outpeer.kz" data-i18n-alt="dataScienceCertificateAlt"></a>
+              <div class="course-copy"><h3 data-i18n="dataScienceCourseTitle">Data Science</h3><p data-i18n="dataScienceCourseText">Курс Outpeer.kz: 26 недель, 6 модулей и 156 часов. Завершён в декабре 2025 года.</p></div>
+            </article>
+            <article class="course-card">
+              <a class="course-image" href="assets/certificate-python-generation.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/certificate-python-generation.jpg" alt="Сертификат Stepik с отличием за курс «Поколение Python: курс для начинающих»" data-i18n-alt="pythonCertificateAlt"></a>
+              <div class="course-copy"><h3 data-i18n="pythonCourseTitle">«Поколение Python»: курс для начинающих</h3><p data-i18n="pythonCourseText">Stepik.org · сертификат с отличием · результат 78% · 5 августа 2021 года.</p></div>
+            </article>
+            <article class="course-card">
+              <a class="course-image" href="assets/certificate-media-literacy.png" target="_blank" rel="noopener noreferrer"><img src="assets/certificate-media-literacy.png" alt="Сертификат участника презентации по медиаграмотности в KBTU" data-i18n-alt="mediaLiteracyCertificateAlt"></a>
+              <div class="course-copy"><h3 data-i18n="mediaLiteracyCourseTitle">Медиаграмотность и дезинформация в сети</h3><p data-i18n="mediaLiteracyCourseText">Участие в презентации в KBTU как итоговом проекте тренинга Navigating Online Media and Disinformation от American Councils.</p></div>
+            </article>
+          </div>
         </section>
       </div>
     </main>`
