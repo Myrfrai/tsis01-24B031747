@@ -24,6 +24,7 @@ Persistent sidebar
 - Centered near the top of the main area: profile photo, followed by the label **3rd-year student**.
 - Under the photo and label: a short personal overview that identifies the student as an Information Systems major at KBTU. Do not show the previous school.
 - Sidebar links: **Projects** and **Interests**.
+- Do not show a separate name wordmark in the upper-left corner or a repeated privacy line at the bottom of pages.
 - At the bottom of the sidebar: clickable Gmail, GitHub, and LinkedIn icons. These represent the three contact links; they are not decorative diamonds.
 - Add a visible language selector to the sidebar so the required language switching is available on every page.
 

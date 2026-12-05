@@ -85,7 +85,7 @@ The five supplied project images are used in the project list: spacecraft detect
 | FR-06 | The sidebar shall provide clickable Gmail, GitHub, and LinkedIn icons with accessible names and the supplied destinations. | Must |
 | FR-07 | A visitor shall be able to switch between Kazakh, Russian, and English from every main page. | Must |
 | FR-08 | The language switch shall keep the visitor on the corresponding page in the selected language. | Should |
-| FR-09 | The portfolio shall show a short privacy statement explaining that only selected public information is shared. | Should |
+| FR-09 | The sidebar shall omit a separate name wordmark, and pages shall omit the repeated privacy footer. | Must |
 | FR-10 | The Reading section shall show the three supplied book covers with each title beneath its cover. | Must |
 | FR-11 | The Gaming section shall show Deadlock, The Binding of Isaac: Repentance, and Barotrauma with their supplied images. | Must |
 | FR-12 | The Sport section shall list 34 pull-ups, a 70 kg bench press, and a 12 km run. | Must |

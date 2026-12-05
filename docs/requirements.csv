@@ -7,7 +7,7 @@ FR-05,FR,,Link each project card to its matching public GitHub repository using 
 FR-06,FR,,Provide clickable Gmail GitHub and LinkedIn icons in the sidebar with accessible names,Must,2
 FR-07,FR,,Allow visitors to switch between Kazakh Russian and English on every main page,Must,2
 FR-08,FR,,Keep the visitor on the corresponding page after changing language,Should,2
-FR-09,FR,,Show a short privacy statement in the portfolio,Should,2
+FR-09,FR,,Omit the separate sidebar name wordmark and repeated privacy footer,Must,2
 FR-10,FR,,Show the three supplied book covers with each title beneath it,Must,2
 FR-11,FR,,Show Deadlock The Binding of Isaac Repentance and Barotrauma with supplied images,Must,2
 FR-12,FR,,List 34 pull-ups a 70 kg bench press and a 12 km run under Sport,Must,2

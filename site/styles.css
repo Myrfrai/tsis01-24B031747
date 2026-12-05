@@ -37,16 +37,6 @@ a { color: inherit; }
   background: var(--surface);
 }
 
-.site-name {
-  width: fit-content;
-  margin: 0 0 58px 8px;
-  color: var(--text);
-  font-size: 1.1rem;
-  font-weight: 700;
-  letter-spacing: .02em;
-  text-decoration: none;
-}
-
 .main-nav { display: grid; gap: 8px; }
 
 .nav-link {
@@ -132,15 +122,6 @@ a { color: inherit; }
 .overview h2 { margin: 0 0 10px; font-size: 1.2rem; font-weight: 600; }
 .overview p { margin: 0; color: #565656; font-size: 1.02rem; }
 
-.privacy-note {
-  width: min(100%, 920px);
-  margin: auto auto 0;
-  padding-top: 30px;
-  color: #858585;
-  font-size: .78rem;
-  text-align: center;
-}
-
 .projects-content, .interests-content { max-width: none; }
 .page-heading { width: min(100%, 1100px); margin: 0 auto 30px; }
 .page-heading h1 { margin: 0; font-size: clamp(1.8rem, 3vw, 2.35rem); font-weight: 650; letter-spacing: -.03em; }
@@ -195,7 +176,7 @@ a:focus-visible, select:focus-visible { outline: 3px solid #8e9aff; outline-offs
     display: grid;
     width: 100%;
     grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-areas: "brand language" "navigation contacts";
+    grid-template-areas: "language language" "navigation contacts";
     align-items: center;
     column-gap: 10px;
     min-height: 0;
@@ -204,7 +185,6 @@ a:focus-visible, select:focus-visible { outline: 3px solid #8e9aff; outline-offs
     border-bottom: 1px solid var(--line);
   }
 
-  .site-name { grid-area: brand; margin: 0 0 4px 2px; }
   .main-nav { grid-area: navigation; display: flex; flex-wrap: wrap; gap: 3px; }
   .nav-link { padding: 7px 9px; font-size: .92rem; }
   .language-control { position: static; grid-area: language; display: flex; align-items: center; justify-self: end; gap: 7px; margin: 0; }
