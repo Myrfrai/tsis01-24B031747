@@ -39,7 +39,7 @@ a { color: inherit; }
 
 .main-nav {
   position: absolute;
-  top: 50%;
+  top: calc(50% - 42px);
   right: 22px;
   left: 22px;
   display: grid;
