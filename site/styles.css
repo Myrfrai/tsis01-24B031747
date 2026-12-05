@@ -12,6 +12,8 @@
 * { box-sizing: border-box; }
 
 html { min-width: 320px; background: var(--background); }
+html.i18n-pending body,
+html.route-pending body { visibility: hidden; }
 
 body {
   margin: 0;
@@ -94,10 +96,19 @@ a { color: inherit; }
 .github { color: #222; }
 
 .main-content {
+  view-transition-name: page-content;
   width: calc(100% - 226px);
   min-height: 100vh;
   margin-left: 226px;
   padding: 54px clamp(28px, 7vw, 96px) 28px;
+}
+
+::view-transition-old(page-content),
+::view-transition-new(page-content) { animation-duration: 160ms; }
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(page-content),
+  ::view-transition-new(page-content) { animation-duration: 1ms; }
 }
 
 .home-content { display: flex; flex-direction: column; align-items: center; }

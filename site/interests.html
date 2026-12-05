@@ -5,6 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Интересы Даулета Ержанулы." data-meta-key="interestsDescription">
     <title data-title-key="interestsTitle">Даулет Ержанулы — Интересы</title>
+    <script>
+      (() => {
+        try {
+          const preferred = localStorage.getItem("portfolio-language");
+          if (["kk", "en"].includes(preferred)) {
+            document.documentElement.lang = preferred;
+            document.documentElement.classList.add("i18n-pending");
+          }
+          const file = location.pathname.split("/").pop();
+          const pageForFile = file === "projects.html" ? "projects" : file === "interests.html" ? "interests" : "home";
+          const route = location.hash.slice(1);
+          if (["home", "projects", "interests"].includes(route) && route !== pageForFile) {
+            document.documentElement.classList.add("route-pending");
+          }
+        } catch {}
+      })();
+    </script>
     <link rel="stylesheet" href="styles.css">
     <script src="site.js" defer></script>
   </head>

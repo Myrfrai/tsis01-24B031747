@@ -169,12 +169,72 @@ const translations = {
   }
 };
 
-const pageKey = document.querySelector("[data-title-key]")?.dataset.titleKey;
+const pageFiles = { home: "index.html", projects: "projects.html", interests: "interests.html" };
+const pageTitleKeys = { home: "homeTitle", projects: "projectsTitle", interests: "interestsTitle" };
+const pageMarkup = {
+  home: `
+    <main class="main-content home-content">
+      <section class="profile" aria-labelledby="profile-name">
+        <img class="profile-photo" src="assets/profile.jpg" alt="Фото Даулета Ержанулы" data-i18n-alt="profileAlt">
+        <p class="student-label" data-i18n="studentLabel">Студент 3-го курса</p>
+        <h1 id="profile-name">Daulet Yerzhanuly</h1>
+        <div class="overview">
+          <h2 data-i18n="overviewTitle">Обо мне</h2>
+          <p data-i18n="overviewText">Я студент 3-го курса KBTU по специальности «Информационные системы». Интересуюсь машинным обучением и практическими проектами. Я прошёл курс Data Science в Outpeer.kz и ищу стажировку на позицию ML Engineer. На сайте — мои проекты и интересы.</p>
+        </div>
+      </section>
+    </main>`,
+  projects: `
+    <main class="main-content projects-content">
+      <header class="page-heading"><h1 data-i18n="projectsHeading">Проекты</h1></header>
+      <section class="project-list" aria-label="Проекты">
+        <article class="project-row"><div class="project-image"><img src="assets/spacecraft-detection.png" alt="Результат обнаружения космического объекта" data-i18n-alt="spacecraftAlt"></div><div class="project-copy"><h2 data-i18n="spacecraftTitle">Обнаружение космических объектов</h2><p data-i18n="spacecraftText">Модель YOLOv8 для обнаружения космических аппаратов на изображениях набора SPARK 2022.</p><a class="project-link" href="https://github.com/Myrfrai/spark2022-space-debris-detection" target="_blank" rel="noopener noreferrer" data-i18n="viewRepository">Открыть проект на GitHub</a></div></article>
+        <article class="project-row"><div class="project-image"><img src="assets/cifar10-classifier.png" alt="Классификация изображения лошади моделью CIFAR-10" data-i18n-alt="cifarAlt"></div><div class="project-copy"><h2 data-i18n="cifarTitle">Классификатор CIFAR-10</h2><p data-i18n="cifarText">Свёрточная нейронная сеть классифицирует изображения CIFAR-10; для демонстрации используется приложение Streamlit.</p><a class="project-link" href="https://github.com/Myrfrai/cifar-10" target="_blank" rel="noopener noreferrer" data-i18n="viewRepository">Открыть проект на GitHub</a></div></article>
+        <article class="project-row"><div class="project-image"><img src="assets/insurance-costs.png" alt="Распределение расходов на медицинское страхование" data-i18n-alt="insuranceAlt"></div><div class="project-copy"><h2 data-i18n="insuranceTitle">Прогноз стоимости медицинского страхования</h2><p data-i18n="insuranceText">Сравнение моделей регрессии для оценки расходов на медицинское страхование.</p><a class="project-link" href="https://github.com/Myrfrai/medical_insurance_cost" target="_blank" rel="noopener noreferrer" data-i18n="viewRepository">Открыть проект на GitHub</a></div></article>
+        <article class="project-row"><div class="project-image"><img src="assets/customer-clusters.png" alt="Кластеры клиентов в пространстве PCA" data-i18n-alt="clustersAlt"></div><div class="project-copy"><h2 data-i18n="clustersTitle">Кластеризация клиентов</h2><p data-i18n="clustersText">Группировка клиентов кредитных карт методом K-Means с предварительной обработкой данных и анализом PCA.</p><a class="project-link" href="https://github.com/Myrfrai/credit_card_clustering" target="_blank" rel="noopener noreferrer" data-i18n="viewRepository">Открыть проект на GitHub</a></div></article>
+        <article class="project-row"><div class="project-image"><img src="assets/movielens-recommendations.png" alt="Топ фильмов по количеству оценок" data-i18n-alt="moviesAlt"></div><div class="project-copy"><h2 data-i18n="moviesTitle">Система рекомендаций фильмов</h2><p data-i18n="moviesText">Рекомендации на основе популярности, содержания фильмов и совместной фильтрации на данных MovieLens 100K.</p><a class="project-link" href="https://github.com/Myrfrai/RS_MovieLens100K" target="_blank" rel="noopener noreferrer" data-i18n="viewRepository">Открыть проект на GitHub</a></div></article>
+      </section>
+    </main>`,
+  interests: `
+    <main class="main-content interests-content">
+      <header class="page-heading"><h1 data-i18n="interestsHeading">Интересы</h1></header>
+      <nav class="interest-shortcuts" aria-label="Быстрые переходы" data-i18n-aria="interestShortcutsAria">
+        <ul><li><a href="#gaming" data-i18n="gamingShortcut">Гейминг</a></li><li><a href="#reading" data-i18n="readingShortcut">Книги</a></li><li><a href="#sport" data-i18n="sportShortcut">Спорт</a></li></ul>
+      </nav>
+      <div class="interest-sections">
+        <section class="interest-section" id="reading" aria-labelledby="reading-heading">
+          <h2 id="reading-heading" data-i18n="readingHeading">Прочитанные книги</h2>
+          <div class="interest-gallery books-gallery">
+            <figure class="interest-item"><img src="assets/book-cuckoos-nest.png" alt="Обложка книги One Flew Over the Cuckoo's Nest" data-i18n-alt="cuckoosAlt"><figcaption data-i18n="cuckoosTitle">One Flew Over the Cuckoo's Nest</figcaption></figure>
+            <figure class="interest-item"><img src="assets/book-1984.png" alt="Обложка книги 1984" data-i18n-alt="book1984Alt"><figcaption data-i18n="book1984Title">1984</figcaption></figure>
+            <figure class="interest-item"><img src="assets/book-great-gatsby.png" alt="Обложка книги The Great Gatsby" data-i18n-alt="gatsbyAlt"><figcaption data-i18n="gatsbyTitle">The Great Gatsby</figcaption></figure>
+          </div>
+        </section>
+        <section class="interest-section" id="gaming" aria-labelledby="gaming-heading">
+          <h2 id="gaming-heading" data-i18n="gamingHeading">Гейминг</h2>
+          <div class="interest-gallery games-gallery">
+            <figure class="interest-item"><img src="assets/game-deadlock.png" alt="Обложка игры Deadlock" data-i18n-alt="deadlockAlt"><figcaption>Deadlock</figcaption></figure>
+            <figure class="interest-item"><img src="assets/game-binding-of-isaac.png" alt="Обложка игры The Binding of Isaac: Repentance" data-i18n-alt="isaacAlt"><figcaption>The Binding of Isaac: Repentance</figcaption></figure>
+            <figure class="interest-item"><img src="assets/game-barotrauma.png" alt="Обложка игры Barotrauma" data-i18n-alt="barotraumaAlt"><figcaption>Barotrauma</figcaption></figure>
+          </div>
+        </section>
+        <section class="interest-section" id="sport" aria-labelledby="sport-heading">
+          <h2 id="sport-heading" data-i18n="sportHeading">Спорт</h2>
+          <ul class="sport-list"><li data-i18n="pullups">34 подтягивания</li><li data-i18n="benchPress">Жим лёжа — 70 кг</li><li data-i18n="running">Бег — 12 км за один раз</li></ul>
+        </section>
+      </div>
+    </main>`
+};
+
+let currentPage = "home";
+let currentLanguage = "ru";
+let pageKey = "homeTitle";
 const languageSelects = document.querySelectorAll(".language-select");
 
 function setLanguage(language) {
   const selected = translations[language] ? language : "ru";
   const dictionary = translations[selected];
+  currentLanguage = selected;
   document.documentElement.lang = selected;
 
   document.querySelectorAll("[data-i18n]").forEach((element) => {
@@ -201,9 +261,88 @@ function setLanguage(language) {
   try { localStorage.setItem("portfolio-language", selected); } catch {}
 }
 
+function pageFromPath(pathname) {
+  const filename = pathname.split("/").pop().toLowerCase();
+  if (filename === pageFiles.projects) return "projects";
+  if (filename === pageFiles.interests) return "interests";
+  return "home";
+}
+
+function pageFromLocation() {
+  const hashPage = location.hash.slice(1);
+  if (pageMarkup[hashPage]) return hashPage;
+  if (pageMarkup[history.state?.page]) return history.state.page;
+  return pageFromPath(location.pathname);
+}
+
+function updateActiveNavigation(page) {
+  document.querySelectorAll(".main-nav a").forEach((link) => {
+    const active = pageFromPath(new URL(link.href, location.href).pathname) === page;
+    link.classList.toggle("active", active);
+    if (active) link.setAttribute("aria-current", "page");
+    else link.removeAttribute("aria-current");
+  });
+}
+
+function renderPageContent(page) {
+  const template = document.createElement("template");
+  template.innerHTML = pageMarkup[page].trim();
+  const nextMain = template.content.firstElementChild;
+  const currentMain = document.querySelector(".main-content");
+  if (!nextMain || !currentMain) return;
+
+  currentMain.replaceWith(nextMain);
+  currentPage = page;
+  pageKey = pageTitleKeys[page];
+  const description = document.querySelector("meta[name='description'][data-meta-key]");
+  if (description) description.dataset.metaKey = `${page}Description`;
+  updateActiveNavigation(page);
+}
+
+function navigateTo(page, updateHistory = true) {
+  if (!pageMarkup[page] || page === currentPage) return;
+  if (updateHistory) {
+    const destination = location.protocol === "file:"
+      ? `#${page}`
+      : new URL(pageFiles[page], location.href).pathname;
+    history.pushState({ page }, "", destination);
+  }
+
+  const update = () => {
+    renderPageContent(page);
+    setLanguage(currentLanguage);
+    window.scrollTo(0, 0);
+  };
+
+  if (document.startViewTransition) document.startViewTransition(update);
+  else update();
+}
+
+document.addEventListener("click", (event) => {
+  const link = event.target.closest(".main-nav a");
+  if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  const page = pageFromPath(new URL(link.href, location.href).pathname);
+  if (!pageMarkup[page]) return;
+  event.preventDefault();
+  navigateTo(page);
+});
+
+window.addEventListener("popstate", () => {
+  const page = pageFromLocation();
+  if (page !== currentPage) navigateTo(page, false);
+});
+
 let savedLanguage = "ru";
 try { savedLanguage = localStorage.getItem("portfolio-language") || "ru"; } catch {}
-setLanguage(savedLanguage);
+currentPage = pageFromLocation();
+pageKey = pageTitleKeys[currentPage];
+if (currentPage !== pageFromPath(location.pathname)) renderPageContent(currentPage);
+try {
+  setLanguage(savedLanguage);
+} finally {
+  document.documentElement.classList.remove("i18n-pending", "route-pending");
+}
+updateActiveNavigation(currentPage);
 languageSelects.forEach((select) => {
   select.addEventListener("change", (event) => setLanguage(event.target.value));
 });
