@@ -37,7 +37,15 @@ a { color: inherit; }
   background: var(--surface);
 }
 
-.main-nav { display: grid; gap: 8px; }
+.main-nav {
+  position: absolute;
+  top: 50%;
+  right: 22px;
+  left: 22px;
+  display: grid;
+  gap: 8px;
+  transform: translateY(-50%);
+}
 
 .nav-link {
   display: block;
@@ -185,7 +193,7 @@ a:focus-visible, select:focus-visible { outline: 3px solid #8e9aff; outline-offs
     border-bottom: 1px solid var(--line);
   }
 
-  .main-nav { grid-area: navigation; display: flex; flex-wrap: wrap; gap: 3px; }
+  .main-nav { position: static; grid-area: navigation; display: flex; flex-wrap: wrap; gap: 3px; transform: none; }
   .nav-link { padding: 7px 9px; font-size: .92rem; }
   .language-control { position: static; grid-area: language; display: flex; align-items: center; justify-self: end; gap: 7px; margin: 0; }
   .language-select { width: auto; padding: 5px 7px; }
