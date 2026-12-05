@@ -17,7 +17,39 @@ const translations = {
     studentLabel: "Студент 3-го курса",
     profileAlt: "Фото Даулета Ержанулы",
     overviewTitle: "Обо мне",
-    overviewText: "Я студент 3-го курса KBTU по специальности «Информационные системы». Интересуюсь машинным обучением и практическими проектами. Я прошёл курс Data Science в Outpeer.kz и ищу стажировку на позицию ML Engineer. На сайте — мои проекты и интересы.",
+    overviewIntroLead: "Меня зовут ",
+    overviewName: "Даулет Ержанулы",
+    overviewIntroMiddle: ". Я студент 3-го курса ",
+    overviewUniversity: "KBTU",
+    overviewMajorLead: " по специальности ",
+    overviewMajor: "«Информационные системы»",
+    overviewIntroTail: ". Развиваюсь в направлении машинного обучения и анализа данных.",
+    overviewBackgroundLead: "Мой учебный бэкграунд включает курс Data Science в ",
+    overviewOutpeer: "Outpeer.kz",
+    overviewBackgroundMiddle: " (26 недель, 6 модулей и 156 часов) и курс «Поколение Python» на ",
+    overviewStepik: "Stepik",
+    overviewBackgroundTail: ".",
+    overviewProjectsLead: "В своих проектах я проходил практический цикл ",
+    overviewMachineLearning: "машинного обучения",
+    overviewProjectsWorkflow: ": ",
+    overviewExploring: "изучал данные",
+    overviewProjectsAnd: " и ",
+    overviewPreparingData: "подготавливал данные",
+    overviewProjectsComma: ", ",
+    overviewTrainingModels: "обучал модели",
+    overviewComparingMetrics: "сравнивал метрики",
+    overviewProjectsAndPresenting: " и ",
+    overviewPresentingResults: "представлял результаты",
+    overviewProjectsTail: ". Мой опыт охватывает компьютерное зрение, прогнозирование, кластеризацию и рекомендательные системы. Подробнее — ",
+    overviewProjectsLink: "мои ML-проекты",
+    overviewCareerLead: "Сейчас ищу ",
+    overviewCareerRole: "стажировку на позицию ML Engineer",
+    overviewCareerTail: ", где смогу развивать навыки и работать над прикладными задачами.",
+    overviewInterestsLead: "Вне учёбы люблю читать и играть. На странице ",
+    overviewInterestsLink: "интересов",
+    overviewInterestsMiddle: " собрал любимые книги и игры. В разделе ",
+    overviewCoursesLink: "пройденных курсов",
+    overviewInterestsTail: " размещены мои сертификаты.",
     projectsHeading: "Проекты",
     projectDetailPageTitle: "Подробности проекта",
     projectDetailsCta: "Подробности проекта →",
@@ -81,7 +113,39 @@ const translations = {
     studentLabel: "3rd-year student",
     profileAlt: "Photo of Daulet Yerzhanuly",
     overviewTitle: "About me",
-    overviewText: "I am a third-year Information Systems student at KBTU. I am interested in machine learning and practical projects. I completed the Data Science course at Outpeer.kz and am looking for an ML Engineer internship. This site presents my projects and interests.",
+    overviewIntroLead: "My name is ",
+    overviewName: "Daulet Yerzhanuly",
+    overviewIntroMiddle: ". I am a third-year student at ",
+    overviewUniversity: "KBTU",
+    overviewMajorLead: " majoring in ",
+    overviewMajor: "Information Systems",
+    overviewIntroTail: ". I focus on machine learning and data analysis.",
+    overviewBackgroundLead: "My academic background includes the Data Science course at ",
+    overviewOutpeer: "Outpeer.kz",
+    overviewBackgroundMiddle: " (26 weeks, 6 modules, 156 hours) and the Python Generation course on ",
+    overviewStepik: "Stepik",
+    overviewBackgroundTail: ".",
+    overviewProjectsLead: "In my projects, I have worked through the practical ",
+    overviewMachineLearning: "machine learning",
+    overviewProjectsWorkflow: " workflow: ",
+    overviewExploring: "exploring",
+    overviewProjectsAnd: " and ",
+    overviewPreparingData: "preparing data",
+    overviewProjectsComma: ", ",
+    overviewTrainingModels: "training models",
+    overviewComparingMetrics: "comparing metrics",
+    overviewProjectsAndPresenting: ", and ",
+    overviewPresentingResults: "presenting results",
+    overviewProjectsTail: ". My work covers computer vision, prediction, clustering, and recommender systems. See ",
+    overviewProjectsLink: "my ML projects",
+    overviewCareerLead: "I am currently looking for an ",
+    overviewCareerRole: "ML Engineer internship",
+    overviewCareerTail: " where I can keep developing my skills and work on applied problems.",
+    overviewInterestsLead: "Outside my studies, I enjoy reading and gaming. On the ",
+    overviewInterestsLink: "interests",
+    overviewInterestsMiddle: " page, I share books and games I enjoy. The ",
+    overviewCoursesLink: "completed courses",
+    overviewInterestsTail: " section includes my certificates.",
     projectsHeading: "Projects",
     projectDetailPageTitle: "Project details",
     projectDetailsCta: "Project details →",
@@ -145,7 +209,39 @@ const translations = {
     studentLabel: "3-курс студенті",
     profileAlt: "Даулет Ержанулының фотосы",
     overviewTitle: "Өзім туралы",
-    overviewText: "Мен KBTU-дың Ақпараттық жүйелер мамандығында оқитын 3-курс студентімін. Машиналық оқытуға және практикалық жобаларға қызығамын. Outpeer.kz платформасында Data Science курсын аяқтадым және ML Engineer тағылымдамасын іздеп жүрмін. Бұл сайтта жобаларым мен қызығушылықтарым көрсетілген.",
+    overviewIntroLead: "Менің атым — ",
+    overviewName: "Даулет Ержанулы",
+    overviewIntroMiddle: ". ",
+    overviewUniversity: "KBTU",
+    overviewMajorLead: " университетінде ",
+    overviewMajor: "Ақпараттық жүйелер",
+    overviewIntroTail: " мамандығы бойынша 3-курста оқимын. Машиналық оқыту мен деректерді талдау бағытын дамытып жүрмін.",
+    overviewBackgroundLead: "Оқу бэкграундымда Data Science курсы бар: ",
+    overviewOutpeer: "Outpeer.kz",
+    overviewBackgroundMiddle: " (26 апта, 6 модуль, 156 сағат). Сондай-ақ «Python буыны» курсын аяқтадым: ",
+    overviewStepik: "Stepik",
+    overviewBackgroundTail: ".",
+    overviewProjectsLead: "Жобаларымда ",
+    overviewMachineLearning: "машиналық оқыту",
+    overviewProjectsWorkflow: " бағытындағы практикалық кезеңдерден өттім: ",
+    overviewExploring: "деректерді зерттедім",
+    overviewProjectsAnd: " және ",
+    overviewPreparingData: "деректерді дайындадым",
+    overviewProjectsComma: ", ",
+    overviewTrainingModels: "модельдерді оқыттым",
+    overviewComparingMetrics: "метрикаларды салыстырдым",
+    overviewProjectsAndPresenting: " және ",
+    overviewPresentingResults: "нәтижелерді ұсындым",
+    overviewProjectsTail: ". Компьютерлік көру, болжау, кластерлеу және ұсыныс жүйелерімен жұмыс істедім. Толығырақ — ",
+    overviewProjectsLink: "ML жобаларым",
+    overviewCareerLead: "Қазір ",
+    overviewCareerRole: "ML Engineer тағылымдамасын",
+    overviewCareerTail: " іздеп жүрмін, онда дағдыларымды дамытып, қолданбалы міндеттермен жұмыс істей аламын.",
+    overviewInterestsLead: "Оқудан тыс уақытта кітап оқып, ойын ойнағанды ұнатамын. ",
+    overviewInterestsLink: "Қызығушылықтар",
+    overviewInterestsMiddle: " бетінде оқыған кітаптарым мен ойындарымды жинақтадым. ",
+    overviewCoursesLink: "Аяқталған курстар",
+    overviewInterestsTail: " бөлімінде сертификаттарым бар.",
     projectsHeading: "Жобалар",
     projectDetailPageTitle: "Жоба туралы толық ақпарат",
     projectDetailsCta: "Толық ақпарат →",
@@ -211,7 +307,11 @@ const pageMarkup = {
         <h1 id="profile-name">Daulet Yerzhanuly</h1>
         <div class="overview">
           <h2 data-i18n="overviewTitle">Обо мне</h2>
-          <p data-i18n="overviewText">Я студент 3-го курса KBTU по специальности «Информационные системы». Интересуюсь машинным обучением и практическими проектами. Я прошёл курс Data Science в Outpeer.kz и ищу стажировку на позицию ML Engineer. На сайте — мои проекты и интересы.</p>
+          <p><span data-i18n="overviewIntroLead">Меня зовут </span><strong data-i18n="overviewName">Даулет Ержанулы</strong><span data-i18n="overviewIntroMiddle">. Я студент 3-го курса </span><strong data-i18n="overviewUniversity">KBTU</strong><span data-i18n="overviewMajorLead"> по специальности </span><strong data-i18n="overviewMajor">«Информационные системы»</strong><span data-i18n="overviewIntroTail">. Развиваюсь в направлении машинного обучения и анализа данных.</span></p>
+          <p><span data-i18n="overviewBackgroundLead">Мой учебный бэкграунд включает курс Data Science в </span><mark class="marker-blue" data-i18n="overviewOutpeer">Outpeer.kz</mark><span data-i18n="overviewBackgroundMiddle"> (26 недель, 6 модулей и 156 часов) и курс «Поколение Python» на </span><mark class="marker-green" data-i18n="overviewStepik">Stepik</mark><span data-i18n="overviewBackgroundTail">.</span></p>
+          <p><span data-i18n="overviewProjectsLead">В своих проектах я проходил практический цикл </span><strong data-i18n="overviewMachineLearning">машинного обучения</strong><span data-i18n="overviewProjectsWorkflow">: </span><mark class="marker-yellow" data-i18n="overviewExploring">изучал данные</mark><span data-i18n="overviewProjectsAnd"> и </span><mark class="marker-yellow" data-i18n="overviewPreparingData">подготавливал данные</mark><span data-i18n="overviewProjectsComma">, </span><mark class="marker-yellow" data-i18n="overviewTrainingModels">обучал модели</mark><span data-i18n="overviewProjectsComma">, </span><mark class="marker-yellow" data-i18n="overviewComparingMetrics">сравнивал метрики</mark><span data-i18n="overviewProjectsAndPresenting"> и </span><mark class="marker-red" data-i18n="overviewPresentingResults">представлял результаты</mark><span data-i18n="overviewProjectsTail">. Мой опыт охватывает компьютерное зрение, прогнозирование, кластеризацию и рекомендательные системы. Подробнее — </span><a class="overview-link route-link" href="projects.html" data-page="projects" data-i18n="overviewProjectsLink">мои ML-проекты</a>.</p>
+          <p><span data-i18n="overviewCareerLead">Сейчас ищу </span><strong data-i18n="overviewCareerRole">стажировку на позицию ML Engineer</strong><span data-i18n="overviewCareerTail">, где смогу развивать навыки и работать над прикладными задачами.</span></p>
+          <p><span data-i18n="overviewInterestsLead">Вне учёбы люблю читать и играть. На странице </span><a class="overview-link route-link" href="interests.html" data-page="interests" data-i18n="overviewInterestsLink">интересов</a><span data-i18n="overviewInterestsMiddle"> собрал любимые книги и игры. В разделе </span><a class="overview-link route-link" href="interests.html#courses" data-page="interests" data-section="courses" data-i18n="overviewCoursesLink">пройденных курсов</a><span data-i18n="overviewInterestsTail"> размещены мои сертификаты.</span></p>
         </div>
       </section>
     </main>`,
@@ -383,7 +483,7 @@ function renderPageContent(page, projectSlug = null) {
 
 function navigateTo(page, updateHistory = true, projectSlug = null) {
   const nextProjectSlug = page === "projectDetail" ? projectSlug || projectSlugFromLocation() : null;
-  if (!pageMarkup[page] || (page === currentPage && (page !== "projectDetail" || nextProjectSlug === currentProjectSlug))) return;
+  if (!pageMarkup[page] || (page === currentPage && (page !== "projectDetail" || nextProjectSlug === currentProjectSlug))) return Promise.resolve();
   if (updateHistory) {
     const destination = location.protocol === "file:"
       ? page === "projectDetail" ? `#project=${encodeURIComponent(nextProjectSlug)}` : `#${page}`
@@ -397,8 +497,9 @@ function navigateTo(page, updateHistory = true, projectSlug = null) {
     window.scrollTo(0, 0);
   };
 
-  if (document.startViewTransition) document.startViewTransition(update);
-  else update();
+  if (document.startViewTransition) return document.startViewTransition(update).finished;
+  update();
+  return Promise.resolve();
 }
 
 document.addEventListener("click", (event) => {
@@ -414,7 +515,10 @@ document.addEventListener("click", (event) => {
   const page = pageFromPath(new URL(link.href, location.href).pathname);
   if (!pageMarkup[page]) return;
   event.preventDefault();
-  navigateTo(page);
+  const section = link.dataset.section;
+  navigateTo(page).then(() => {
+    if (section) document.getElementById(section)?.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
 });
 
 window.addEventListener("popstate", () => {
