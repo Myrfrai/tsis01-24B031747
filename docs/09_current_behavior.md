@@ -41,3 +41,4 @@ Record manual checks here after establishing the baseline and after each refacto
 | Date | Pages / languages checked | Result | Notes |
 | --- | --- | --- | --- |
 | 2026-12-06 | All checklist items | Passed | User confirmed that every item works. |
+| 2026-12-06 | Site rendering and language switching after markup refactor | Passed | User confirmed that the site and language switching work normally. |

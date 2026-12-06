@@ -10,6 +10,7 @@ let currentLanguage = "ru";
 let pageKey = "homeTitle";
 let currentProjectSlug = null;
 let currentBookSlug = null;
+document.querySelector("#app").innerHTML = window.appShell;
 const languageSelects = document.querySelectorAll(".language-select");
 
 function projectSlugFromLocation() {
@@ -206,7 +207,7 @@ currentProjectSlug = projectSlugFromLocation();
 currentBookSlug = bookSlugFromLocation();
 currentPage = pageFromLocation();
 pageKey = pageTitleKeys[currentPage];
-if (currentPage !== pageFromPath(location.pathname)) renderPageContent(currentPage, currentProjectSlug, currentBookSlug);
+renderPageContent(currentPage, currentProjectSlug, currentBookSlug);
 try {
   setLanguage(savedLanguage);
 } finally {

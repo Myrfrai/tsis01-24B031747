@@ -8,16 +8,16 @@ The portfolio has three main pages—Home, Projects, and Interests—with detail
 
 ## Run locally
 
-Open `site/index.html` in a browser. The site uses vanilla HTML, CSS, and JavaScript; no package installation or build step is required. Project and book detail views support query routes when hosted and hash routes when opened as local files.
+Open `site/index.html` in a browser with JavaScript enabled. The site uses vanilla HTML, CSS, and JavaScript; no package installation or build step is required. Project and book detail views support query routes when hosted and hash routes when opened as local files.
 
 ## Repository map
 
-- `site/index.html` — Home page and shared sidebar.
+- `site/index.html` — Home entry point and document metadata.
 - `site/projects.html` — Projects page and project detail entry point.
 - `site/interests.html` — Interests, book gallery, and book detail entry point.
 - `site/site.js` — language-switching behavior, rendering, and client-side navigation.
 - `site/translations.js` — interface, project, course, and overview text in Kazakh, Russian, and English.
-- `site/page-content.js` — page templates and project/book metadata.
+- `site/page-content.js` — shared sidebar, page templates, and project/book metadata; the single source for rendered site markup.
 - `site/project-readmes.js` — English project README content.
 - `site/project-readmes-localized.js` — Russian and Kazakh project README content.
 - `site/book-reviews.js` — book reviews in Kazakh, Russian, and English.
