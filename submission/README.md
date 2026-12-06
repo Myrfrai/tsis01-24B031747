@@ -13,8 +13,8 @@ The original submission checklist names these files:
 
 | File | Status |
 | --- | --- |
-| `01_Report.pdf` | Not present in this folder; export the final report from the completed project documentation if required by the course. |
-| `03_AI_Evidence.pdf` | Not present; the Markdown records in `../ai/` are retrospective summaries, not verbatim transcripts. Export evidence only in the format accepted by the instructor. |
-| `05_presentation.pptx` | Not present; create this separately if required by the course. |
+| `01_Report.pdf` | Prepared from the project requirements, design, privacy, testing, deployment, and reflection records. |
+| `03_AI_Evidence.pdf` | Prepared from `../ai/` and `../docs/05_ai_review.md`. These are retrospective summaries, not verbatim conversation exports. |
+| `05_presentation.pptx` | Eight-slide editable presentation covering the project, implementation, testing, privacy, launch, and next checks. |
 
-The website and Markdown documentation are prepared, but the PDF and presentation deliverables above have not been created by this README update.
+The PDFs and presentation are included with the source project. The AI evidence document states the limits of the archived conversation records; it does not claim to reproduce full transcripts.
