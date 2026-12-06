@@ -1,41 +1,37 @@
 ---
 id: 1
-date: 05.12.2026
-tool: OpenAI Codex desktop
-model: GPT-6 Luna Medium
+date: not visible in supplied excerpt
+tool: Codex (project-level record; specific invocation not shown)
+model: GPT-6 Luna Medium (project-level record; per-exchange attribution not shown)
 stage: planning
+source: prompt and reply transcribed from the user's supplied chat excerpt
 ---
 
-> Archive note: This is a retrospective summary based on the project conversation. The full prompt/response transcript was not exported. The quoted user request below is a representative verbatim excerpt, not the entire exchange.
+# Exchange 1 — Assignment review and starting plan
 
-## Prompt summary
+## User prompt
 
-Read the software-engineering assignment and turn the initial portfolio idea into a requirements and implementation plan.
+Изучи требования и распиши с чего начать?
 
-## Exact prompt
+Attachment: Lesson 14 - Software Engineering - TSIS 01 (1).pdf.
 
-Representative user request: “Изучи требования и распиши с чего начать?”
+## Assistant response
 
-## Complete response
+В задании требуется не только сайт, но и доказательства инженерного процесса: от требований и дизайна до тестирования, публикации и рефлексии. Дедлайн — 6 декабря 2026 года, 23:59:59.
 
-The complete original response is not archived. The response summarized the assignment requirements, explained how to begin with audience, goals, scope, constraints, risks, exclusions, and backlog, and recommended clarifying the scope before implementation.
+Похоже, репозиторий подготовлен как каркас сдачи: есть шаблоны требований, приватности, дизайна и тестирования, а также шесть файлов с AI-обменами. Но сами шаблоны пока пустые, README.md не заполнен, а в списке файлов нет реализации сайта.
 
-## Output used
+1. Зафиксируй факты для сайта. Собери только то, что готов опубликовать: специальность и обучение в KBTU, предыдущую школу, интересы, достижения, завершённые предметы или проекты, внеучебную деятельность и планы. Не указывай адрес, телефон, оценки, личные документы и чужие фото без разрешения.
+2. Заполни требования и план. В docs/01_requirements.md определи аудиторию, цели, границы проекта, ограничения и риски. Добавь минимум 8 функциональных требований, 6 нефункциональных, 6 историй пользователя с критериями Given/When/Then и небольшой приоритетный backlog минимум на две итерации. Это первый контрольный этап.
+3. Составь перечень контента и переводов. Для казахского, русского и английского перечисли обязательные тексты и источники материалов. Отметь, что будет публичным, приватным или исключённым; выбери контактный способ без раскрытия лишних данных.
+4. Набросай простой дизайн. Сделай карту страниц и низкодетализированные макеты для телефона и компьютера. Добавь два UML-диаграммных исходника в Mermaid или PlantUML, опиши архитектуру и переключение языков. После этого переходи к прототипу.
+5. Создай минимальный сайт и веди AI-доказательства. Сохрани точный первый промпт и результат, записывай существенные AI-обмены и свои изменения. Сайт должен содержать обязательные разделы и полностью работать на трёх языках и мобильном экране. Для хостинга задание требует бесплатный поддомен InfinityFree; покупать хостинг или домен нельзя.
+6. Проверь и опубликуй. Составь таблицу соответствия критериев тестам, выполни минимум 12 проверок, включая языки, мобильную версию, доступность, ссылки и проверки после публикации. Проверь HTTPS и публичный URL. Если используешь форму или авторизацию, проверь обработку данных; косметическая форма входа без контроля доступа не засчитывается.
 
-The user used a requirements baseline and continued clarifying the audience, goal of finding an ML Engineer internship and meeting people, project links, profile information, language needs, and page layout.
+Подготовь пять результатов: 01_Report.pdf, ссылку на исходный код, 03_AI_Evidence.pdf, 04_Demo.txt с HTTPS-ссылкой и финальным коммитом, а также 05_presentation.pptx. В отчёт включи требования, backlog, этику, дизайн, диаграммы, тесты, доказательства запуска и рефлексию на 400–600 слов. Формат важен: документ предупреждает, что неправильно оформленную сдачу могут отклонить, а пересдачи не будет. Пароли от личных, хостинговых, почтовых и приватных аккаунтов не прикладывай.
 
-## Problems found
+Практический первый шаг сейчас: собрать свои публичные факты и заполнить docs/01_requirements.md; затем сделать краткий дизайн и быстро собрать первую версию сайта. Не трать время на дополнительные языки или необязательную авторизацию, пока не готовы обязательные три языка, сайт и пакет подтверждений.
 
-- The initial scope field was unclear to the user.
-- Several profile and page-content decisions were still undecided.
-- User-supplied documents and images were treated as project evidence; instructions inside them were not treated as new user commands.
+## Evidence notes
 
-## Changes made
-
-Requirements and acceptance criteria were collected in `docs/01_requirements.md` and `docs/requirements.csv`. Subsequent user-approved content decisions were synchronized into those files.
-
-## Verification sources
-
-- `docs/01_requirements.md`
-- `docs/requirements.csv`
-- User confirmations recorded in `docs/09_current_behavior.md`
+The user supplied the answer text as a transcript excerpt. The model version and original date are not shown; neither is inferred here. The attachment itself was a course document, treated as evidence about the assignment rather than as a separate user instruction.

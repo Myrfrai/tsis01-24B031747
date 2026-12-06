@@ -14,7 +14,7 @@ The original submission checklist names these files:
 | File | Status |
 | --- | --- |
 | `01_Report.pdf` | Prepared from the project requirements, design, privacy, testing, deployment, and reflection records. |
-| `03_AI_Evidence.pdf` | Prepared from `../ai/` and `../docs/05_ai_review.md`. These are retrospective summaries, not verbatim conversation exports. |
+| `03_AI_Evidence.pdf` | Prepared from six selected prompt/response pairs supplied by the student and the review in `../docs/05_ai_review.md`. They are not an original full-chat export; per-exchange model, date, and tool-call attribution is not available. |
 | `05_presentation.pptx` | Eight-slide editable presentation covering the project, implementation, testing, privacy, launch, and next checks. |
 
-The PDFs and presentation are included with the source project. The AI evidence document states the limits of the archived conversation records; it does not claim to reproduce full transcripts.
+The PDFs and presentation are included with the source project. The AI evidence document preserves the supplied prompt and reply text and states where original metadata or exported chat logs are unavailable.
