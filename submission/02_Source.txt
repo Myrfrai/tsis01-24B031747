@@ -1,2 +1,3 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Source repository: https://github.com/Myrfrai/tsis01-24B031747
+Vibe platform: Codex GPT-6 Luna Medium
+Published project: https://24b031747.freedev.app/
