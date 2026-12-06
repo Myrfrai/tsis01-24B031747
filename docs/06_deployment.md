@@ -1,5 +1,7 @@
 # Deployment and launch
 
+The portfolio is live on the user's InfinityFree account. This record captures the public URL, the launch review, and the evidence available in the repository.
+
 ## Hosting platforms (all must use HTTPS)
 
 - **Host:** InfinityFree free hosting.

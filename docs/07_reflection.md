@@ -1,5 +1,7 @@
 # Reflection (400-600 words)
 
+This reflection follows the project from requirement discovery through deployment.
+
 ## From first prompt to launch
 
 I began with a broad goal: create a personal portfolio that helps employers understand my background as an Information Systems student and lets other students connect with me. At first, the scope was unclear. I gradually turned it into three main sections: Home, Projects, and Interests. I chose a static site because the content is mostly text, images, and links; it does not need accounts or a database.

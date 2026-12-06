@@ -30,5 +30,5 @@ No new defect was reported during the latest refactor verification. Previously r
 
 - The site is static and has no forms, visitor-submitted content, backend, or authentication. Input validation for visitor data is therefore not applicable to the current scope.
 - The selected language is stored in the browser. No visitor profile or account data is collected by the site.
-- Project repository, GitHub, and LinkedIn links use HTTPS. No direct email address is published. The deployment host's HTTPS configuration has not been independently verified here.
+- The published site and its main/detail routes opened over HTTPS during the browser check in [`06_deployment.md`](06_deployment.md). The browser accepted the HTTPS connection; certificate details and the hosting provider's server configuration were not separately audited. No direct email address is published.
 - No separate secrets scan, penetration test, backup restore, or deployment failure test was performed. Do not put private credentials or personal documents into the public repository; publish only profile details and assets intentionally selected for the portfolio.

@@ -139,6 +139,7 @@ Compared with the initial model, the continued training achieved:
 
 If you use the SPARK dataset, please cite:
 
+```bibtex
 @dataset{rathinam_2022_spark,
 author = {Rathinam, Arunkumar and
 Gaudilliere, Vincent and
@@ -154,7 +155,9 @@ publisher = {Zenodo},
 doi = {10.5281/zenodo.6599762},
 url = {https://doi.org/10.5281/zenodo.6599762}
 }
+```
 
+```bibtex
 @article{pauly_2023_lessons,
 author = {Pauly, Leo and Jamrozik, Michele Lynn and del Castillo, Miguel Ortiz and Borgue, Olivia and Singh, Inder Pal and Makhdoomi, Mohatashem Reyaz and Christidi-Loumpasefski, Olga-Orsalia and Gaudillière, Vincent and Martinez, Carol and Rathinam, Arunkumar and Hein, Andreas and Olivares-Mendez, Miguel and Aouada, Djamila},
 title = {Lessons from a Space Lab: An Image Acquisition Perspective},
@@ -166,6 +169,7 @@ doi = {https://doi.org/10.1155/2023/9944614},
 url = {https://onlinelibrary.wiley.com/doi/abs/10.1155/2023/9944614},
 year = {2023}
 }
+```
 
 ## Acknowledgements
 

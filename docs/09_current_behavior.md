@@ -18,7 +18,7 @@ Use this checklist before and after refactoring. Preserve the listed behavior un
 - [1] Projects contains five entries: spacecraft detection, CIFAR-10 classification, insurance cost prediction, customer clustering, and MovieLens recommendations.
 - [1] Interests contains the three book covers, three games, and three completed courses with certificate links.
 - [1] The book detail pages contain reviews for *One Flew Over the Cuckoo’s Nest*, *1984*, and *The Great Gatsby*.
-- [1] Contact icons point to the supplied email, GitHub, and LinkedIn destinations.
+- [1] Contact icons point to the user's GitHub and LinkedIn profiles; no direct email link is published.
 
 ## Languages
 

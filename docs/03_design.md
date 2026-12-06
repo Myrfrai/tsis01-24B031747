@@ -27,6 +27,8 @@ Hosted detail URLs use `projects.html?project=<slug>` and `interests.html?book=<
 
 ## Pages and content
 
+The shared shell links the three primary pages, while each project and book can open a focused detail view.
+
 ### Home
 
 The home page presents the profile photo, year-of-study label, name and education, previous school (Школа-лицей № 1 имени Талгата Бигельдинова), course background, practical machine-learning workflow, project link, internship goal, and links to interests and completed courses. The overview has enough vertical space to scroll below the text.

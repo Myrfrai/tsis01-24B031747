@@ -6,7 +6,7 @@
 
 - Public name: **Daulet Yerzhanuly**.
 - KBTU major: **Information Systems**.
-- Previous school: Школа-лицей № 1 имени Талгата Бигельдинова.
+- Previous school: School-lyceum No. 1 named after Talgat Bigeldinov.
 - LinkedIn: [linkedin.com/in/myrfrai](https://www.linkedin.com/in/myrfrai/).
 - GitHub profile: [github.com/Myrfrai](https://github.com/Myrfrai).
 - Course certificates supplied: **Data Science** (Outpeer.kz), **Python Generation** (Stepik), and a certificate for a follow-up project related to the **Navigating Online Media and Disinformation** training. Certificate identifiers and other personal certificate details are intentionally not transcribed into the public profile.
@@ -102,6 +102,8 @@ The five supplied project images are used in the project list: spacecraft detect
 
 ## User stories and acceptance criteria
 
+These stories describe the deployed portfolio's current scope and must stay aligned with `docs/09_current_behavior.md`.
+
 ### US-01: Recruiter reviews the profile
 
 As a recruiter, I want to understand the student's background and ML interests so I can decide whether to contact them about an internship.
@@ -120,7 +122,7 @@ As a visitor, I want a dedicated projects page so I can review the student's wor
 
 As a recruiter or student, I want clear professional contact options so I can reach the student.
 
-- **AC-05:** Given I view the sidebar, when I select a contact icon, then the matching supplied email, GitHub profile, or LinkedIn page opens, and the icon has an accessible name.
+- **AC-05:** Given I view the sidebar, when I select a contact icon, then the matching GitHub profile or LinkedIn page opens, and the icon has an accessible name.
 
 ### US-04: Visitor changes language
 
@@ -160,8 +162,10 @@ As a visitor using a phone, I want to navigate and read project cards comfortabl
 | 2 - Maintainability and content review | Refactor incrementally without changing approved behavior; review translations, descriptions, accessibility, and privacy. | Easier-to-maintain static site with verified content. |
 | 3 - Quality and launch | Check all links, languages, mobile layouts, and HTTPS; deploy to InfinityFree; prepare report and evidence. | Tested HTTPS release and launch evidence for Checkpoints 04-05. |
 
-## Remaining content checks
+## Content maintenance checks
 
-- Confirm that each project description and translated README accurately reflect the student's contribution and repository.
-- Review the final wording of the Home overview and book reviews in Kazakh and English.
-- Confirm the deployment URL and hosting evidence before marking launch requirements complete.
+The deployment URL and launch evidence are recorded in [`06_deployment.md`](06_deployment.md). The user confirmed that the site and language switching work, and selected hosted pages were manually checked during launch review. Future content updates should continue to:
+
+- Recheck each project description and localized README against the corresponding repository before publishing changes.
+- Review Kazakh and English wording when adding or changing biography and book-review text; the launch review was not a professional translation audit.
+- Recheck outbound links and responsive behavior after significant changes. The latest launch review did not click every external link or repeat every viewport and keyboard check.

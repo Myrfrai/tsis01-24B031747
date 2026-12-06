@@ -25,7 +25,16 @@ Open `site/index.html` in a browser with JavaScript enabled. The site uses vanil
 - `site/styles.css` — shared layout, detail views, and responsive styles.
 - `site/assets/` — profile, project, book, game, and certificate images.
 - `docs/01_requirements.md` — current requirements and acceptance criteria.
+- `docs/02_content_privacy.md` — approved public content, privacy choices, and risks.
+- `docs/03_design.md` — page structure, architecture, navigation, and responsive behavior.
+- `docs/04_testing.md` — recorded automated and manual checks, including their limits.
+- `docs/05_ai_review.md` — AI workflow and review decisions.
+- `docs/06_deployment.md` — live URL, launch checks, and screenshots.
+- `docs/07_reflection.md` — project reflection.
+- `docs/08_checkpoints.md` — requirements-to-launch checkpoints.
 - `docs/09_current_behavior.md` — behavior baseline and refactor checklist.
+- `ai/` — retrospective summaries of representative project exchanges; these are not verbatim transcripts.
+- `submission/README.md` — submission package status and files still to export.
 
 ## Hosting and privacy
 

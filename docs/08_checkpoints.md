@@ -1,5 +1,7 @@
 # Supervision checkpoints
 
+These checkpoints summarize the student's review and project progress; they do not imply instructor approval or grading.
+
 ## 01 Requirements
 
 **Completed — student/user review.** Defined the audience as employers and students, the goal of finding an ML Engineer internship and making connections, and the scope of the portfolio. The user supplied profile details, project links, images, and content preferences. The public school detail was added only after the user explicitly approved it. Direct Gmail publication was later removed at the user's request. See [`01_requirements.md`](01_requirements.md).

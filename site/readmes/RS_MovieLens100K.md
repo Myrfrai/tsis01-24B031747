@@ -14,6 +14,8 @@ The MovieLens 100k dataset contains 100,000 ratings from 943 users on 1,682 movi
 
 ## Features
 
+The application offers a popularity baseline, item-similarity recommendations, and user-based collaborative filtering so the approaches can be compared.
+
 ### Popularity-Based Recommendations
 
 - Calculates top-rated movies using a weighted score formula: `score = rating_count * avg_rating`
@@ -21,6 +23,8 @@ The MovieLens 100k dataset contains 100,000 ratings from 943 users on 1,682 movi
 - Avoids skewing results with obscure, highly-rated movies
 
 ### Content-Based Filtering
+
+These methods rank movies by similarity to a selected title using its metadata and genres.
 
 #### Genre Matching (Simple)
 - Identifies movies sharing overlapping genres with a target title

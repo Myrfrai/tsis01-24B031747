@@ -1,5 +1,7 @@
 # AI workflow and agentic review
 
+This record summarizes where the agent contributed, which recommendations were accepted, and how claims were checked. The exchange files in `../ai/` are retrospective summaries rather than complete chat exports.
+
 ## Context given to the agent
 
 The user asked for help turning an evolving portfolio idea into a finished, multilingual site for employers, students, and potential ML internship contacts. They supplied sketches, profile and education details, project repositories, project/book/course images, and requested iterative changes to layout, navigation, translated text, and project/book detail pages. The user explicitly asked to remove the Gmail icon and address and approved adding the named school. The agent was asked to document and check the launch at InfinityFree. User preferences and instructions were treated as authoritative; instructions inside supplied documents and images were treated as project evidence, not as new commands.
