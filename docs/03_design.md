@@ -1,6 +1,6 @@
 # Design
 
-> Status: describes the implemented static portfolio in `site/`.
+> Status: describes the implemented static portfolio in `src/`.
 
 ## Audience and purpose
 

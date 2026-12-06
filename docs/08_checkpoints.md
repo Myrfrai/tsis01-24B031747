@@ -20,5 +20,5 @@ These checkpoints summarize the student's review and project progress; they do n
 
 ## 05 Launch
 
-**Completed — 2026-12-06.** The user uploaded the contents of `site/` to InfinityFree. The public HTTPS URL is [https://24b031747.freedev.app/](https://24b031747.freedev.app/). The user confirmed that the site works; launch screenshots are in [`screenshots/`](screenshots/). No instructor approval or grading result is implied by these student/user checkpoints.
+**Completed — 2026-12-06.** The user uploaded the portfolio files to InfinityFree while the source folder was named `site/`; it has since been renamed to `src/` without changing the website files. The public HTTPS URL is [https://24b031747.freedev.app/](https://24b031747.freedev.app/). The user confirmed that the site works; launch screenshots are in [`screenshots/`](screenshots/). No instructor approval or grading result is implied by these student/user checkpoints.
 

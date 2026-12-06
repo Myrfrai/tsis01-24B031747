@@ -10,11 +10,11 @@ The user asked for help planning and refining a multilingual portfolio for an ML
 
 | ID | AI suggestion or draft | Decision | User review and project outcome | Evidence |
 | --- | --- | --- | --- | --- |
-| A-01 | Start with approved public facts and requirements; address privacy before building. | Accepted | The student supplied approved profile/course details and later requested removal of Gmail. The public site uses GitHub and LinkedIn and omits private contact details. | Exchange 1; docs/02_content_privacy.md; sidebar in site/page-content.js. |
-| A-02 | Keep a dedicated Projects page and use the five supplied repository projects as portfolio content. | Accepted | The student provided five repositories and project images. The implemented Projects page contains those five projects. | Exchange 2; docs/01_requirements.md; site/page-content.js. |
+| A-01 | Start with approved public facts and requirements; address privacy before building. | Accepted | The student supplied approved profile/course details and later requested removal of Gmail. The public site uses GitHub and LinkedIn and omits private contact details. | Exchange 1; docs/02_content_privacy.md; sidebar in src/page-content.js. |
+| A-02 | Keep a dedicated Projects page and use the five supplied repository projects as portfolio content. | Accepted | The student provided five repositories and project images. The implemented Projects page contains those five projects. | Exchange 2; docs/01_requirements.md; src/page-content.js. |
 | A-03 | Prioritize the three required languages and finish the core portfolio before optional languages or authentication. | Accepted | The user kept the site in Kazakh, Russian, and English; the current scope has no authentication. | Exchange 1; docs/01_requirements.md; submission.json. |
 | C-01 | The initial draft placed About / Education on a separate top-level page. | Corrected | The user specified a Home page containing the profile overview and education, with only Home, Projects, and Interests as main navigation destinations. The current sitemap follows that direction. | Exchanges 2–3; docs/03_design.md. |
-| R-01 | The initial draft proposed a separate Contact page. | Rejected | The user chose contact icons in the shared sidebar instead of a Contact page; the site exposes GitHub and LinkedIn there. | Exchanges 2–3; site/page-content.js. |
+| R-01 | The initial draft proposed a separate Contact page. | Rejected | The user chose contact icons in the shared sidebar instead of a Contact page; the site exposes GitHub and LinkedIn there. | Exchanges 2–3; src/page-content.js. |
 
 The records distinguish a corrected draft from a rejected page suggestion. The user's later removal of Gmail and replacement of the Sport section with Completed Courses are recorded as subsequent user decisions, not mislabeled as AI suggestions.
 

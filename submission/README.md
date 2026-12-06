@@ -2,7 +2,7 @@
 
 The project source and launch evidence are maintained in the repository:
 
-- Website source: [`../site/`](../site/)
+- Website source: [`../src/`](../src/)
 - Requirements, design, content/privacy, testing, deployment, reflection, and checkpoints: [`../docs/`](../docs/)
 - AI workflow records: [`../ai/`](../ai/) and [`../docs/05_ai_review.md`](../docs/05_ai_review.md)
 - Published site: [https://24b031747.freedev.app/](https://24b031747.freedev.app/)

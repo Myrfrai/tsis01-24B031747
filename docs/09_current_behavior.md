@@ -4,7 +4,7 @@ Use this checklist before and after refactoring. Preserve the listed behavior un
 
 ## Pages and navigation
 
-- [1] The site opens from `site/index.html` without a package install or build step.
+- [1] The site opens from `src/index.html` without a package install or build step.
 - [1] The sidebar navigates between Home, Projects, and Interests without a full page reload when JavaScript is available.
 - [1] Browser Back and Forward restore the page and any selected project or book detail.
 - [1] A project card opens its project detail; the detail has a localized README, repository link, and return link.

@@ -6,11 +6,11 @@
 
 | Check | Result | Notes |
 | --- | --- | --- |
-| JavaScript syntax: `node --check site/site.js` | Passed | No syntax errors reported. |
-| JavaScript syntax: `node --check site/page-content.js` | Passed | No syntax errors reported. |
-| JavaScript syntax: `node --check site/translations.js` | Passed | No syntax errors reported. |
-| JavaScript syntax: `node --check site/project-readmes-localized.js` | Passed | No syntax errors reported. |
-| JavaScript syntax: `node --check site/book-reviews.js` | Passed | No syntax errors reported. |
+| JavaScript syntax: `node --check src/site.js` | Passed | No syntax errors reported. |
+| JavaScript syntax: `node --check src/page-content.js` | Passed | No syntax errors reported. |
+| JavaScript syntax: `node --check src/translations.js` | Passed | No syntax errors reported. |
+| JavaScript syntax: `node --check src/project-readmes-localized.js` | Passed | No syntax errors reported. |
+| JavaScript syntax: `node --check src/book-reviews.js` | Passed | No syntax errors reported. |
 | Acceptance-criteria source checks | 15 assertions passed; 12 criteria pass and 3 remain partial | One-off Node assertions check all 15 AC mappings for data, templates, locale maps, links, route handlers, focus rules, breakpoints, and referenced local assets. Three criteria still need runtime checks beyond the passing source assertions. The exact mapping and outcomes are in [`tests.csv`](tests.csv). |
 | `git diff --check` | Passed | No whitespace errors reported. |
 

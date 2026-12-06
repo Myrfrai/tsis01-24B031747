@@ -12,7 +12,7 @@ The interface and portfolio content are available in Kazakh, Russian, and Englis
 | Data Science and Python course background | Home and Interests | Course names, provider, and certificate summaries are localized. |
 | Five ML/data projects | Projects and project detail views | Summaries link to the user's public GitHub repositories; detailed READMEs are localized. |
 | Three books, three games, and completed courses | Interests | Book reviews and essential labels are localized. Certificate images were supplied by the user. |
-| Navigation, metadata, and detail-page controls | All pages | Localized UI strings are stored in `site/translations.js`. |
+| Navigation, metadata, and detail-page controls | All pages | Localized UI strings are stored in `src/translations.js`. |
 
 ## Public / private / omitted
 

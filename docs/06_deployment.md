@@ -7,7 +7,7 @@ The portfolio is live on the user's InfinityFree account. This record captures t
 - **Host:** InfinityFree free hosting.
 - **Free subdomain:** `freedev.app`.
 - **Protocol:** HTTPS.
-- **Upload method:** uploaded the contents of the project's `site/` directory to the hosting account's `htdocs` directory, preserving the `assets/` and `readmes/` subdirectories.
+- **Current upload source:** upload the contents of `src/` to the hosting account's `htdocs` directory, preserving the `assets/` and `readmes/` subdirectories. The initial launch upload used the same files while the directory was named `site/`; it was later renamed to `src/` to match the submission guide.
 
 InfinityFree announced `freedev.app` as one of its free subdomain options. See the [InfinityFree announcement](https://forum.infinityfree.com/t/11-new-free-subdomain-options-now-available/118868).
 
