@@ -1,0 +1,24 @@
+flowchart LR
+    Visitor[Visitor]
+    Recruiter[Recruiter]
+    Home((Read profile))
+    Projects((Browse projects))
+    ProjectDetail((Read localized project details))
+    Interests((Browse books games and courses))
+    BookReview((Read book review))
+    Language((Choose language))
+    Contact((Open GitHub or LinkedIn))
+
+    Visitor --> Home
+    Visitor --> Projects
+    Visitor --> ProjectDetail
+    Visitor --> Interests
+    Visitor --> BookReview
+    Visitor --> Language
+    Visitor --> Contact
+    Recruiter --> Home
+    Recruiter --> Projects
+    Recruiter --> ProjectDetail
+    Recruiter --> Contact
+    Projects --> ProjectDetail
+    Interests --> BookReview

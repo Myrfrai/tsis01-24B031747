@@ -23,7 +23,7 @@ flowchart TD
 
 The shared sidebar links to Home, Projects, and Interests and contains the language selector and GitHub and LinkedIn links. Project details keep Projects active; book reviews keep Interests active. Detail pages provide a link back to their parent list.
 
-Editable Mermaid source files for the navigation, static-site architecture, and deployment flow are maintained in [`diagrams/`](diagrams/).
+Editable Mermaid source files for the navigation, static-site architecture, deployment flow, use case, and component structure are maintained in [`diagrams/`](diagrams/). Low-fidelity desktop and mobile wireframes are recorded in [`diagrams/04_wireframes.md`](diagrams/04_wireframes.md).
 
 Hosted detail URLs use `projects.html?project=<slug>` and `interests.html?book=<slug>`. When the site is opened from local files, hash routes are used instead. Navigation uses the History API and renders the requested page without a full document reload when JavaScript is available. Browser Back and Forward restore the route and detail selection.
 
@@ -87,6 +87,8 @@ classDiagram
   SiteController --> LocalizedContent : select language content
   PageContent --> StaticAssets : display
 ```
+
+The standalone component diagram is in [`diagrams/06_component_class.mmd`](diagrams/06_component_class.mmd); the visitor actions are in [`diagrams/05_use_case.mmd`](diagrams/05_use_case.mmd). These editable source diagrams and the wireframes document the implemented layout and interaction paths, rather than proposing new site features.
 
 ## Data, privacy, and external links
 

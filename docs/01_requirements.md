@@ -31,7 +31,7 @@ Implemented pages and content:
 
 1. **Home:** profile photo, localized name and student label, KBTU / Information Systems background, previous school, completed courses, ML workflow, links to projects and interests, and the ML Engineer internship goal.
 2. **Projects:** five project cards with an image and summary. Selecting a card opens its detail view with a localized README, a GitHub repository link, and a return link.
-3. **Interests:** a Reading gallery, Gaming gallery, and Completed Courses section. Each book cover opens a separate review view. Course cards show certificate images and descriptions. There are no sport achievements in the current scope.
+3. **Interests:** a Reading gallery, Gaming gallery, and Completed Courses section. Each book cover opens a separate review view. Course cards show certificate images and descriptions.
 
 The site supports Kazakh, Russian, and English on main and detail views and is usable on desktop and mobile. Project links:
 

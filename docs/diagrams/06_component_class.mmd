@@ -1,0 +1,44 @@
+classDiagram
+    class EntryPages {
+      index.html
+      projects.html
+      interests.html
+    }
+    class SiteController {
+      site.js
+      resolveRoute()
+      navigateTo()
+      setLanguage()
+      restoreHistory()
+    }
+    class PageContent {
+      page-content.js
+      appShell
+      pageMarkup
+      projectDetails
+      bookDetails
+    }
+    class TranslationData {
+      translations.js
+      kk
+      ru
+      en
+    }
+    class ProjectReadmes {
+      project-readmes.js
+      project-readmes-localized.js
+    }
+    class BookReviews {
+      book-reviews.js
+    }
+    class StaticAssets {
+      profile and project images
+      book covers and certificates
+    }
+
+    EntryPages --> SiteController : load scripts
+    SiteController --> PageContent : render route
+    SiteController --> TranslationData : update interface
+    SiteController --> ProjectReadmes : render project detail
+    SiteController --> BookReviews : render book detail
+    PageContent --> StaticAssets : display media
