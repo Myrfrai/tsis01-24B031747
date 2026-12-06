@@ -1,7 +1,6 @@
 Live demo: https://24b031747.freedev.app/
 Source repository: https://github.com/Myrfrai/tsis01-24B031747
-Source branch: main
-Release tag: none
+Commit: v1.0
 Test credentials: Not required; this static site has no authentication.
 Known limitations:
 - Content updates require editing and uploading site files; there is no content management system.
