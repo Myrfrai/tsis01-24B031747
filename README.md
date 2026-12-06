@@ -24,6 +24,7 @@ Open `site/index.html` in a browser with JavaScript enabled. The site uses vanil
 - `site/readmes/` — source Markdown files for project READMEs.
 - `site/styles.css` — shared layout, detail views, and responsive styles.
 - `site/assets/` — profile, project, book, game, and certificate images.
+- `src/README.md` — source-code map; the authoritative static-site source is kept in `site/`, which is also the upload-ready directory.
 - `docs/01_requirements.md` — current requirements and acceptance criteria.
 - `docs/02_content_privacy.md` — approved public content, privacy choices, and risks.
 - `docs/03_design.md` — page structure, architecture, navigation, and responsive behavior.
