@@ -1,0 +1,14 @@
+flowchart TD
+    Home[Home]
+    Projects[Projects]
+    Interests[Interests]
+    ProjectDetail[Project detail and localized README]
+    BookReview[Book review]
+
+    Home <--> Projects
+    Home <--> Interests
+    Projects --> ProjectDetail
+    Interests --> BookReview
+
+    ProjectDetail --> Projects
+    BookReview --> Interests

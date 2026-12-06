@@ -1,0 +1,12 @@
+flowchart LR
+    Source[Repository site/ directory]
+    Upload[Upload contents to InfinityFree htdocs]
+    Hosting[freedev.app hosting]
+    Visitor[Visitor over HTTPS]
+
+    Source --> Upload
+    Upload --> Hosting
+    Hosting --> Visitor
+
+    Note[Static hosting; no backend or database]
+    Hosting --- Note

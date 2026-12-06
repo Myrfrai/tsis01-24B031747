@@ -23,6 +23,8 @@ flowchart TD
 
 The shared sidebar links to Home, Projects, and Interests and contains the language selector and GitHub and LinkedIn links. Project details keep Projects active; book reviews keep Interests active. Detail pages provide a link back to their parent list.
 
+Editable Mermaid source files for the navigation, static-site architecture, and deployment flow are maintained in [`diagrams/`](diagrams/).
+
 Hosted detail URLs use `projects.html?project=<slug>` and `interests.html?book=<slug>`. When the site is opened from local files, hash routes are used instead. Navigation uses the History API and renders the requested page without a full document reload when JavaScript is available. Browser Back and Forward restore the route and detail selection.
 
 ## Pages and content

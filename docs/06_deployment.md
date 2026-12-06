@@ -31,6 +31,8 @@ Screenshots were captured from the live site and are included in [`docs/screensh
 - [Projects (Russian)](screenshots/launch-projects-ru.png)
 - [Interests (Russian)](screenshots/launch-interests-ru.png)
 
+Copies of these launch screenshots and a short evidence index are in [`docs/evidence/`](evidence/). Editable source for the project diagrams is in [`docs/diagrams/`](diagrams/).
+
 ## Checks on hosted site
 
 | Check | Result | Evidence |

@@ -1,0 +1,15 @@
+flowchart LR
+    Entry[HTML entry pages]
+    Controller[site.js<br/>routing, history, language]
+    Views[page-content.js<br/>shared shell and templates]
+    Translations[translations.js]
+    ProjectContent[Localized project READMEs]
+    BookContent[Localized book reviews]
+    Assets[Static images and certificates]
+
+    Entry --> Controller
+    Controller --> Views
+    Controller --> Translations
+    Controller --> ProjectContent
+    Controller --> BookContent
+    Views --> Assets
