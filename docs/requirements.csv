@@ -4,7 +4,7 @@ FR-02,FR,,Show the approved profile photo third-year-student label and a concise
 FR-03,FR,,Show Gaming Reading and Sport shortcuts that jump to matching Interests sections,Must,2
 FR-04,FR,,Display all five supplied projects with concise repository-checked descriptions,Must,2
 FR-05,FR,,Link each project card to its matching public GitHub repository using HTTPS,Must,2
-FR-06,FR,,Provide clickable Gmail GitHub and LinkedIn icons in the sidebar with accessible names,Must,2
+FR-06,FR,,Provide clickable GitHub and LinkedIn icons in the sidebar with accessible names,Must,2
 FR-07,FR,,Allow visitors to switch between Kazakh Russian and English on every main page,Must,2
 FR-08,FR,,Keep the visitor on the corresponding page after changing language,Should,2
 FR-09,FR,,Omit the separate sidebar name wordmark and repeated privacy footer,Must,2
@@ -25,7 +25,7 @@ US-02,US,,As a visitor I want a dedicated Projects page to review work without s
 AC-03,AC,US-02,Given I select Projects from a main page then a separate page opens with all five supplied projects,Must,2
 AC-04,AC,US-02,Given a project card is displayed when I select its repository link then the matching GitHub repository opens over HTTPS,Must,2
 US-03,US,,As a recruiter or student I want clear professional contact options to reach the student,Must,2
-AC-05,AC,US-03,Given I view the sidebar when I select a contact icon then the matching supplied email GitHub or LinkedIn opens and the icon has an accessible name,Must,2
+AC-05,AC,US-03,Given I view the sidebar when I select a contact icon then the matching GitHub or LinkedIn destination opens and the icon has an accessible name,Must,2
 US-04,US,,As a visitor who speaks Kazakh Russian or English I want to choose a language I understand,Must,2
 AC-06,AC,US-04,Given I select kk ru or en then essential content and controls appear in that language,Must,2
 AC-07,AC,US-04,Given I change language on a page then I remain on the corresponding page and its language is declared correctly,Must,2

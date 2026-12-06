@@ -28,9 +28,6 @@ window.appShell = `
         </select>
       </label>
       <div class="social-links" aria-label="Контакты" data-i18n-aria="contactLinks">
-        <a class="social-link gmail" href="mailto:02.yosma@gmail.com" aria-label="Gmail" title="Gmail">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#EA4335" d="M3 5.5A2.5 2.5 0 0 1 5.5 3h13A2.5 2.5 0 0 1 21 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5z"/><path fill="#fff" d="M5.2 7.2v10.6h2.5v-7.1l4.3 3.3 4.3-3.3v7.1h2.5V7.2l-6.8 5.1z"/></svg>
-        </a>
         <a class="social-link github" href="https://github.com/Myrfrai" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.1.68-3.76-1.32-3.76-1.32-.51-1.3-1.24-1.65-1.24-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 .1.91 2.59 3.39 1.82.1-.72.39-1.2.7-1.48-2.47-.28-5.07-1.25-5.07-5.54 0-1.22.44-2.21 1.16-2.99-.12-.28-.5-1.42.11-2.95 0 0 .95-.3 3.08 1.14a10.7 10.7 0 0 1 5.6 0c2.13-1.44 3.08-1.14 3.08-1.14.61 1.53.23 2.67.11 2.95.72.78 1.16 1.77 1.16 2.99 0 4.3-2.6 5.25-5.08 5.53.4.35.75 1.03.75 2.08v3.09c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8"/></svg>
         </a>

@@ -6,8 +6,7 @@
 
 - Public name: **Daulet Yerzhanuly**.
 - KBTU major: **Information Systems**.
-- The student chose not to publish the previous school.
-- Public email: [02.yosma@gmail.com](mailto:02.yosma@gmail.com).
+- Previous school: Школа-лицей № 1 имени Талгата Бигельдинова.
 - LinkedIn: [linkedin.com/in/myrfrai](https://www.linkedin.com/in/myrfrai/).
 - GitHub profile: [github.com/Myrfrai](https://github.com/Myrfrai).
 - Course certificates supplied: **Data Science** (Outpeer.kz), **Python Generation** (Stepik), and a certificate for a follow-up project related to the **Navigating Online Media and Disinformation** training. Certificate identifiers and other personal certificate details are intentionally not transcribed into the public profile.
@@ -22,15 +21,15 @@
 
 - Understand who the student is, what they study, and what ML work they have done.
 - Browse the student's projects and open their source repositories.
-- Contact the student through LinkedIn, GitHub, or email.
+- Contact the student through LinkedIn or GitHub.
 
 ## Scope
 
-Build and maintain a static personal portfolio in vanilla HTML, CSS, and JavaScript. The site has three main pages—**Home**, **Projects**, and **Interests**—plus detail views for individual projects and books. Navigation uses client-side history when JavaScript is available; local-file hash routes support opening the site without a build step. The desktop layout has a light background, left navigation, centered main content, and a matching right-side panel. The sidebar contains navigation, a language selector, and Gmail, GitHub, and LinkedIn icons.
+Build and maintain a static personal portfolio in vanilla HTML, CSS, and JavaScript. The site has three main pages—**Home**, **Projects**, and **Interests**—plus detail views for individual projects and books. Navigation uses client-side history when JavaScript is available; local-file hash routes support opening the site without a build step. The desktop layout has a light background, left navigation, centered main content, and a matching right-side panel. The sidebar contains navigation, a language selector, and GitHub and LinkedIn icons.
 
 Implemented pages and content:
 
-1. **Home:** profile photo, localized name and student label, KBTU / Information Systems background, completed courses, ML workflow, links to projects and interests, and the ML Engineer internship goal. Do not include the previous school.
+1. **Home:** profile photo, localized name and student label, KBTU / Information Systems background, previous school, completed courses, ML workflow, links to projects and interests, and the ML Engineer internship goal.
 2. **Projects:** five project cards with an image and summary. Selecting a card opens its detail view with a localized README, a GitHub repository link, and a return link.
 3. **Interests:** a Reading gallery, Gaming gallery, and Completed Courses section. Each book cover opens a separate review view. Course cards show certificate images and descriptions. There are no sport achievements in the current scope.
 
@@ -83,7 +82,7 @@ The five supplied project images are used in the project list: spacecraft detect
 | FR-04 | Selecting a project card shall open its detail view with the README localized to the selected language and a repository link. | Must |
 | FR-05 | Interests shall show the three supplied book covers, the three named games, and the completed courses with certificate links. | Must |
 | FR-06 | Selecting a book cover shall open a separate detail view containing the student's review of that book. | Must |
-| FR-07 | The sidebar shall provide Gmail, GitHub, and LinkedIn links with accessible names and the supplied destinations. | Must |
+| FR-07 | The sidebar shall provide GitHub and LinkedIn links with accessible names and the supplied destinations. | Must |
 | FR-08 | Visitors shall be able to switch between Kazakh, Russian, and English on main and detail views. | Must |
 | FR-09 | Changing language shall preserve the current page or detail view; the selected language shall be remembered when the site is reopened. | Must |
 | FR-10 | Browser Back and Forward shall restore the corresponding page or selected detail view. | Should |

@@ -1,79 +1,96 @@
 # Design
 
-> Status: design draft transcribed from the student's sketches. The implementation is in `site/`.
+> Status: describes the implemented static portfolio in `site/`.
 
-## Sitemap and wireframes
+## Audience and purpose
 
-```text
-Home
-├── Projects
-└── Interests
+The portfolio is for employers and students. It presents Daulet Yerzhanuly's Information Systems studies at KBTU, machine-learning work, completed courses, interests, and contact links. Its main goals are to help visitors review his ML projects and make professional contact.
 
-Persistent sidebar
-├── Home / profile
-├── Projects
-├── Interests
-├── Language selector: kk / ru / en
-└── Gmail / GitHub / LinkedIn icons
+## Sitemap and navigation
+
+```mermaid
+flowchart TD
+  Home[Home]
+  Projects[Projects list]
+  Interests[Interests]
+  Project[Project detail and localized README]
+  Book[Book review]
+  Home <--> Projects
+  Home <--> Interests
+  Projects --> Project
+  Interests --> Book
 ```
 
-### Home page sketch
+The shared sidebar links to Home, Projects, and Interests and contains the language selector and GitHub and LinkedIn links. Project details keep Projects active; book reviews keep Interests active. Detail pages provide a link back to their parent list.
 
-- Gentle white background.
-- Vertical navigation panel on the left on desktop.
-- Centered near the top of the main area: profile photo, followed by the label **3rd-year student**.
-- Under the photo and label: a short personal overview that identifies the student as an Information Systems major at KBTU. Do not show the previous school.
-- Sidebar links: **Projects** and **Interests**.
-- Do not show a separate name wordmark in the upper-left corner or a repeated privacy line at the bottom of pages.
-- At the bottom of the sidebar: clickable Gmail, GitHub, and LinkedIn icons. These represent the three contact links; they are not decorative diamonds.
-- Add a visible language selector to the sidebar so the required language switching is available on every page.
+Hosted detail URLs use `projects.html?project=<slug>` and `interests.html?book=<slug>`. When the site is opened from local files, hash routes are used instead. Navigation uses the History API and renders the requested page without a full document reload when JavaScript is available. Browser Back and Forward restore the route and detail selection.
 
-### Projects page sketch
+## Pages and content
 
-- Keep the same white background and left navigation.
-- Selecting **Projects** opens a separate page.
-- Show project entries as vertically stacked horizontal rows. Each row has a project image on the left and a concise description on the right.
-- Use the five supplied project repositories and pair each image with the correct project. Each entry links to its matching GitHub repository.
-- On narrow screens, stack an entry's image and description vertically so the text remains readable.
+### Home
 
-### Interests page sketch
+The home page presents the profile photo, year-of-study label, name and education, previous school (Школа-лицей № 1 имени Талгата Бигельдинова), course background, practical machine-learning workflow, project link, internship goal, and links to interests and completed courses. The overview has enough vertical space to scroll below the text.
 
-- Keep the same page shell and navigation.
-- Begin with a vertical shortcut list in this order: **Gaming**, **Reading**, **Sport**. Each link jumps to its section on the page.
-- Reading: display the supplied book covers with book titles beneath them.
-- Gaming: display the supplied images and names for Deadlock, The Binding of Isaac: Repentance, and Barotrauma.
-- Sport: list 34 pull-ups, a 70 kg bench press, and a 12 km run.
+### Projects
 
-## UML diagrams
+The projects page lists five projects as consistent horizontal cards with an image and concise description: spacecraft debris detection, CIFAR-10 classification, medical insurance cost prediction, credit-card customer clustering, and MovieLens recommendations. Each card opens an internal detail page with a localized README, repository link, and return navigation.
 
-Not drafted yet. Add diagram sources after the sitemap and page responsibilities are confirmed.
+### Interests
 
-## Architecture and page structure
+The interests page contains book covers, games (Deadlock, The Binding of Isaac: Repentance, and Barotrauma), and completed courses with certificate links. Clicking a book opens its separate review page. The three reviews are for *One Flew Over the Cuckoo's Nest*, *1984*, and *The Great Gatsby*.
 
-Not selected yet. Keep the site static and small unless the requirements change. The design currently needs Home, Projects, and Interests routes/pages, shared navigation, a shared language control, and project-list entries.
+### Languages
 
-## Navigation
+Russian, Kazakh, and English are available on every page. Navigation labels, page content, project READMEs, book reviews, and relevant image text are localized. The selected language persists across page transitions and is restored on reopening the site.
 
-- Sidebar links navigate to Home, Projects, and Interests.
-- Gmail uses a `mailto:` link; GitHub and LinkedIn use the supplied HTTPS URLs.
-- Give each icon an accessible name so its destination is clear to assistive technology.
-- On mobile, adapt the sidebar into a compact menu while keeping navigation, language selection, and contact links reachable.
+## Layout and responsive behavior
 
-## Language switching
+On wide screens, the centered layout has three columns: a 256 px left sidebar, flexible main content, and a 256 px right panel. The sidebar remains sticky. At widths up to 1024 px, the layout becomes one column, the right panel is hidden, and the sidebar becomes a compact top bar. Project and course cards stack their media and text vertically on narrow screens. Images retain their aspect ratio and fit their available width.
 
-Provide Kazakh, Russian, and English choices on every page. Switching language should keep the visitor on the equivalent page and update the page language declaration. Translate navigation, all essential page content, contact labels, and metadata.
+## Architecture
 
-## Storage
+The site is plain HTML, CSS, and JavaScript; it has no framework, package installation, build step, backend, or database. The three HTML entry files load shared scripts and provide the app mount point. `page-content.js` defines the shared shell and page markup; `site.js` handles rendering, route changes, browser history, and language updates. `translations.js`, `project-readmes-localized.js`, and `book-reviews.js` hold localized content; project and book metadata are maintained as static data in the site scripts.
 
-No database or user data storage is planned. Profile and project content will be static site content.
+```mermaid
+classDiagram
+  class EntryPages {
+    index.html
+    projects.html
+    interests.html
+  }
+  class SiteController {
+    site.js
+    resolve route
+    render page
+    manage history and language
+  }
+  class PageContent {
+    page-content.js
+    shared shell
+    page templates
+  }
+  class LocalizedContent {
+    translations.js
+    project-readmes-localized.js
+    book-reviews.js
+  }
+  class StaticAssets {
+    profile and project images
+    book covers and certificates
+  }
+  EntryPages --> SiteController : load
+  SiteController --> PageContent : render
+  SiteController --> LocalizedContent : select language content
+  PageContent --> StaticAssets : display
+```
 
-## Design decisions and trade-offs
+## Data, privacy, and external links
 
-1. **Separate Projects page:** This keeps the landing page focused on the student and gives project descriptions room to breathe. It adds a page transition, so the sidebar should remain consistent across pages.
-2. **Project rows with image and description:** This matches the supplied sketch and makes each project easy to scan. On phones, rows need to stack vertically to avoid cramped text.
-3. **Contact icons in the sidebar:** This makes contact options visible throughout the site. Icons need accessible labels and should be recognizable as Gmail, GitHub, and LinkedIn.
-4. **White background and restrained color:** This follows the sketch and keeps attention on the profile and project visuals. Check text contrast when choosing final colors.
+The portfolio content and images are static. The site does not request or store visitor-submitted data and has no sign-in. The selected display language is kept in browser storage. Contact links point to GitHub and LinkedIn; project repository links use HTTPS. The portfolio does not publish a direct email address.
 
-## Reused components
+## Design decisions
 
-No external design components selected. The student's profile photo and five project screenshots are included in `site/assets/`. Certificate PDFs are not included.
+1. Separate list and detail views give project READMEs and book reviews room for full content while preserving a return path.
+2. A shared rendered shell keeps navigation and language controls consistent across pages.
+3. Static content keeps hosting simple and avoids collecting visitor data, at the cost of requiring code edits to update portfolio content.
+4. Responsive single-column cards prioritize readable descriptions and undistorted images on phones.
