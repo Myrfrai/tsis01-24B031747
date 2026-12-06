@@ -1,6 +1,6 @@
 # Requirements baseline
 
-> Status: working draft based on the student's answers and the five public GitHub project descriptions. Confirm the open items at the end before treating this baseline as approved.
+> Status: synchronized with the implemented portfolio and the behavior baseline in `docs/09_current_behavior.md`. The user confirmed that all items in that checklist work. Public copy and deployment details can still be revised.
 
 ## Student profile details supplied
 
@@ -10,7 +10,7 @@
 - Public email: [02.yosma@gmail.com](mailto:02.yosma@gmail.com).
 - LinkedIn: [linkedin.com/in/myrfrai](https://www.linkedin.com/in/myrfrai/).
 - GitHub profile: [github.com/Myrfrai](https://github.com/Myrfrai).
-- Course certificates supplied: **Data Science** (Outpeer.kz); a certificate for a follow-up project related to the **Navigating Online Media and Disinformation** training. Certificate identifiers and other personal certificate details are intentionally not transcribed into the public profile.
+- Course certificates supplied: **Data Science** (Outpeer.kz), **Python Generation** (Stepik), and a certificate for a follow-up project related to the **Navigating Online Media and Disinformation** training. Certificate identifiers and other personal certificate details are intentionally not transcribed into the public profile.
 - The student supplied a profile photo and five project-output images for the website. Do not publish the certificate PDFs.
 
 ## Target audience
@@ -26,15 +26,15 @@
 
 ## Scope
 
-Build an original, multi-page personal portfolio website from the student's sketch. The desktop layout has a gentle white background, a vertical left navigation panel, and a main content area. The navigation links to **Projects** and **Interests**; the student's photo, year-of-study label, and a short overview appear centered near the top of Home. Clickable Gmail, GitHub, and LinkedIn icons appear at the bottom of the sidebar. A language selector must also be available from every main page.
+Build and maintain a static personal portfolio in vanilla HTML, CSS, and JavaScript. The site has three main pages—**Home**, **Projects**, and **Interests**—plus detail views for individual projects and books. Navigation uses client-side history when JavaScript is available; local-file hash routes support opening the site without a build step. The desktop layout has a light background, left navigation, centered main content, and a matching right-side panel. The sidebar contains navigation, a language selector, and Gmail, GitHub, and LinkedIn icons.
 
-Planned pages and content:
+Implemented pages and content:
 
-1. Home: the supplied profile photo, the label **3rd-year student**, and a short overview that includes KBTU and the Information Systems major. Do not include the previous school.
-2. Interests: begin with a vertical list of shortcuts in this order: **Gaming**, **Reading**, **Sport**. Each shortcut jumps to its section on the same page. Reading shows book covers with titles beneath; Gaming shows the three supplied game images and names; Sport lists the supplied personal achievements.
-3. Projects: a separate page with the five current ML/data projects listed below. Stack the projects as horizontal rows: project image on the left and a concise description on the right. On narrow screens, each row can stack vertically.
+1. **Home:** profile photo, localized name and student label, KBTU / Information Systems background, completed courses, ML workflow, links to projects and interests, and the ML Engineer internship goal. Do not include the previous school.
+2. **Projects:** five project cards with an image and summary. Selecting a card opens its detail view with a localized README, a GitHub repository link, and a return link.
+3. **Interests:** a Reading gallery, Gaming gallery, and Completed Courses section. Each book cover opens a separate review view. Course cards show certificate images and descriptions. There are no sport achievements in the current scope.
 
-The site supports Kazakh, Russian, and English on every page and is usable on desktop and mobile. Project links currently supplied:
+The site supports Kazakh, Russian, and English on main and detail views and is usable on desktop and mobile. Project links:
 
 - [Spacecraft detection with YOLOv8 / SPARK 2022](https://github.com/Myrfrai/spark2022-space-debris-detection) - object detection, dataset preparation, training and evaluation.
 - [CIFAR-10 image classifier](https://github.com/Myrfrai/cifar-10) - CNN image classification with a Streamlit demo.
@@ -77,18 +77,17 @@ The five supplied project images are used in the project list: spacecraft detect
 
 | ID | Requirement | Priority |
 | --- | --- | --- |
-| FR-01 | The site shall provide navigation between Home, Projects, and Interests pages. | Must |
-| FR-02 | The Home page shall show the approved profile photo, the label “3rd-year student,” and a concise overview. | Must |
-| FR-03 | The Interests page shall provide shortcut links in the order Gaming, Reading, Sport that jump to matching sections. | Must |
-| FR-04 | The Projects page shall display all five supplied projects with concise descriptions based on their repositories. | Must |
-| FR-05 | Each project card shall link to its corresponding public GitHub repository. | Must |
-| FR-06 | The sidebar shall provide clickable Gmail, GitHub, and LinkedIn icons with accessible names and the supplied destinations. | Must |
-| FR-07 | A visitor shall be able to switch between Kazakh, Russian, and English from every main page. | Must |
-| FR-08 | The language switch shall keep the visitor on the corresponding page in the selected language. | Should |
-| FR-09 | The sidebar shall omit a separate name wordmark, and pages shall omit the repeated privacy footer. | Must |
-| FR-10 | The Reading section shall show the three supplied book covers with each title beneath its cover. | Must |
-| FR-11 | The Gaming section shall show Deadlock, The Binding of Isaac: Repentance, and Barotrauma with their supplied images. | Must |
-| FR-12 | The Sport section shall list 34 pull-ups, a 70 kg bench press, and a 12 km run. | Must |
+| FR-01 | The site shall provide Home, Projects, and Interests pages with shared navigation. | Must |
+| FR-02 | Home shall show the approved profile photo, localized name, student label, education, overview, and links to related content. | Must |
+| FR-03 | Projects shall list the five supplied projects with their matching images and concise descriptions. | Must |
+| FR-04 | Selecting a project card shall open its detail view with the README localized to the selected language and a repository link. | Must |
+| FR-05 | Interests shall show the three supplied book covers, the three named games, and the completed courses with certificate links. | Must |
+| FR-06 | Selecting a book cover shall open a separate detail view containing the student's review of that book. | Must |
+| FR-07 | The sidebar shall provide Gmail, GitHub, and LinkedIn links with accessible names and the supplied destinations. | Must |
+| FR-08 | Visitors shall be able to switch between Kazakh, Russian, and English on main and detail views. | Must |
+| FR-09 | Changing language shall preserve the current page or detail view; the selected language shall be remembered when the site is reopened. | Must |
+| FR-10 | Browser Back and Forward shall restore the corresponding page or selected detail view. | Should |
+| FR-11 | The sidebar shall omit a separate name wordmark, and pages shall omit the repeated privacy footer. | Must |
 
 ## Non-functional requirements
 
@@ -99,7 +98,7 @@ The five supplied project images are used in the project list: spacecraft detect
 | NFR-03 | The site and public repository shall contain no unapproved personal data, passwords, tokens, or private files. | Must |
 | NFR-04 | The deployed site and its links shall use HTTPS. | Must |
 | NFR-05 | Essential pages and project content shall remain understandable if decorative images or effects fail to load. | Should |
-| NFR-06 | Content and presentation shall be organized so translations and project entries can be maintained without duplicating unrelated layout code. | Should |
+| NFR-06 | Content and presentation should be organized so translations and project entries can be maintained without unnecessary duplication. | Should |
 | NFR-07 | Kazakh, Russian, and English text shall be complete, reviewed, and rendered correctly using UTF-8. | Must |
 
 ## User stories and acceptance criteria
@@ -115,8 +114,8 @@ As a recruiter, I want to understand the student's background and ML interests s
 
 As a visitor, I want a dedicated projects page so I can review the student's work without searching through unrelated content.
 
-- **AC-03:** Given I am on any main page, when I select Projects, then a separate Projects page opens and displays all five supplied projects.
-- **AC-04:** Given a project card is displayed, when I select its repository link, then the matching GitHub repository opens over HTTPS.
+- **AC-03:** Given I am on any main page, when I select Projects, then the Projects page displays all five supplied projects and each card opens its detail view.
+- **AC-04:** Given a project detail is open, when I select its repository link, then the matching GitHub repository opens over HTTPS.
 
 ### US-03: Visitor contacts the student
 
@@ -131,15 +130,23 @@ As a Kazakh-, Russian-, or English-speaking visitor, I want to choose my languag
 - **AC-06:** Given I am on a main page, when I select kk, ru, or en, then the essential content and controls appear in that language.
 - **AC-07:** Given I change language on a page, when the new language loads, then I remain on the corresponding page and the page language is declared correctly.
 
-### US-05: Student peer learns about the person
+### US-05: Visitor explores interests and books
 
-As a student, I want to find the owner's interests so I can decide whether we have topics in common.
+As a student, I want to browse the owner's books and games so I can find shared interests.
 
-- **AC-08:** Given I open Interests, when I select Gaming, Reading, or Sport in the shortcut list, then the page jumps to the matching section.
+- **AC-08:** Given I open Interests, when I select a book cover, then that book's review opens in a separate detail view.
 - **AC-11:** Given I open the Reading section, when I browse its gallery, then I see the three supplied book covers with their titles below them.
-- **AC-12:** Given I open Interests, when I read Gaming and Sport, then I see the three named games and the three supplied sports achievements.
+- **AC-12:** Given I open Interests, when I browse Gaming and Completed Courses, then I see the three named games and the course cards with certificate links.
+- **AC-13:** Given I read a book review, when I switch language, then the same review remains open in the selected language.
 
-### US-06: Mobile visitor uses the portfolio
+### US-06: Visitor reads project details
+
+As a recruiter, I want to read project details in my selected language so I can understand the student's work.
+
+- **AC-14:** Given I select a project card, when its detail view opens, then I see the matching localized README, repository link, and a return link.
+- **AC-15:** Given a project detail is open, when I switch language or use browser Back and Forward, then the project detail and language state are preserved.
+
+### US-07: Mobile visitor uses the portfolio
 
 As a visitor using a phone, I want to navigate and read project cards comfortably so I can review the portfolio on the go.
 
@@ -150,13 +157,12 @@ As a visitor using a phone, I want to navigate and read project cards comfortabl
 
 | Iteration | Priority order | Deliverable |
 | --- | --- | --- |
-| 1 - Requirements and design | Confirm public content and contacts; finalize requirements; prepare sitemap, desktop/mobile wireframes, and diagrams. | Requirements baseline approved at Checkpoint 01; design package ready for Checkpoint 02. |
-| 2 - Core portfolio | Build Home, Projects, and Interests pages; add the sidebar, profile overview, five project rows, social icons, and kk/ru/en switching. | Usable local prototype for Checkpoint 03. |
-| 3 - Quality and launch | Review privacy and accessibility; test links, translations, mobile layout, and HTTPS; fix defects; deploy to InfinityFree; prepare report and evidence. | Tested HTTPS release and launch evidence for Checkpoints 04-05. |
+| 1 - Scope and behavior baseline | Keep these requirements and `docs/09_current_behavior.md` aligned with the agreed site. | Current pages, detail views, languages, and navigation are recorded. |
+| 2 - Maintainability and content review | Refactor incrementally without changing approved behavior; review translations, descriptions, accessibility, and privacy. | Easier-to-maintain static site with verified content. |
+| 3 - Quality and launch | Check all links, languages, mobile layouts, and HTTPS; deploy to InfinityFree; prepare report and evidence. | Tested HTTPS release and launch evidence for Checkpoints 04-05. |
 
-## Open items to confirm with the student
+## Remaining content checks
 
-- Any additional education details, achievements, completed subjects, extracurricular activities, or future plans the student wants in the Home overview.
-- Confirm the preferred profile-photo crop and that each project image is paired with the intended repository.
-- Confirm that each project description accurately reflects the student's contribution.
-- Confirm the Home / Projects / Interests structure and desktop/mobile treatment of the sidebar.
+- Confirm that each project description and translated README accurately reflect the student's contribution and repository.
+- Review the final wording of the Home overview and book reviews in Kazakh and English.
+- Confirm the deployment URL and hosting evidence before marking launch requirements complete.

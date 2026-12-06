@@ -1,24 +1,32 @@
 # Daulet Yerzhanuly — personal portfolio
 
-## Scope
+A static portfolio for recruiters, employers, students, and people interested in connecting around software and machine learning.
 
-A static, three-language portfolio with Home, Projects, and Interests pages. The project list links to the five public repositories supplied by the student.
+## Current scope
 
-## How to run
+The portfolio has three main pages—Home, Projects, and Interests—with detail views for five ML/data projects and three book reviews. It also includes completed courses and certificate links. The interface and content support Kazakh, Russian, and English.
 
-Open `site/index.html` in a browser. No build step or package installation is required.
+## Run locally
+
+Open `site/index.html` in a browser. The site uses vanilla HTML, CSS, and JavaScript; no package installation or build step is required. Project and book detail views support query routes when hosted and hash routes when opened as local files.
 
 ## Repository map
 
-- `site/index.html` — home page
-- `site/projects.html` — project list
-- `site/interests.html` — interests page
-- `site/styles.css` — shared layout and responsive styles
-- `site/site.js` — language selection and translations
-- `site/assets/` — profile photo and project images
+- `site/index.html` — Home page and shared sidebar.
+- `site/projects.html` — Projects page and project detail entry point.
+- `site/interests.html` — Interests, book gallery, and book detail entry point.
+- `site/site.js` — translations, page content, language switching, and client-side navigation.
+- `site/project-readmes.js` — English project README content.
+- `site/project-readmes-localized.js` — Russian and Kazakh project README content.
+- `site/book-reviews.js` — book reviews in Kazakh, Russian, and English.
+- `site/readmes/` — source Markdown files for project READMEs.
+- `site/styles.css` — shared layout, detail views, and responsive styles.
+- `site/assets/` — profile, project, book, game, and certificate images.
+- `docs/01_requirements.md` — current requirements and acceptance criteria.
+- `docs/09_current_behavior.md` — behavior baseline and refactor checklist.
 
+## Hosting and privacy
 
-> This repository is public. Never commit passwords, tokens, test logins or private data.
-> Every hosting platform and public URL used in this project must work over HTTPS.
+The course deployment target is InfinityFree with a free subdomain. Use HTTPS for the published site and public web links. This repository is public: do not commit passwords, tokens, test logins, certificate PDFs, or other private data.
 
-> In submission.json, `group` must be exactly one of: `Tue, 13 - 16`, `Tue, 16 - 19`, `Thu, 14 - 17`.
+In `submission.json`, `group` must be exactly one of: `Tue, 13 - 16`, `Tue, 16 - 19`, `Thu, 14 - 17`.
