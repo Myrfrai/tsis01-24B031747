@@ -38,6 +38,7 @@ window.appShell = `
     </aside>
     <main class="main-content"></main>
     <aside class="right-panel" aria-hidden="true"></aside>
+    <footer class="privacy-note" data-section="privacy" data-i18n="privacyNote">На сайте размещена только информация, которую я выбрал для публикации.</footer>
   </div>`;
 window.pageMarkup = {
   home: `

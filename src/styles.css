@@ -43,6 +43,15 @@ a { color: inherit; }
   margin-inline: auto;
 }
 
+.privacy-note {
+  grid-column: 2;
+  padding: 0 28px 22px;
+  color: var(--muted);
+  background: #fff;
+  font-size: .82rem;
+  text-align: center;
+}
+
 .sidebar {
   grid-column: 1;
   position: sticky;
@@ -294,6 +303,7 @@ a:focus-visible, select:focus-visible { outline: 3px solid #8e9aff; outline-offs
   }
 
   .right-panel { display: none; }
+  .privacy-note { grid-column: 1; padding: 8px 20px 18px; }
   .main-nav { position: static; grid-area: navigation; display: flex; flex-wrap: wrap; gap: 3px; transform: none; }
   .nav-link { padding: 7px 9px; font-size: .92rem; }
   .language-control { position: static; grid-area: language; display: flex; align-items: center; justify-self: end; gap: 7px; margin: 0; }

@@ -86,7 +86,7 @@ The five supplied project images are used in the project list: spacecraft detect
 | FR-08 | Visitors shall be able to switch between Kazakh, Russian, and English on main and detail views. | Must |
 | FR-09 | Changing language shall preserve the current page or detail view; the selected language shall be remembered when the site is reopened. | Must |
 | FR-10 | Browser Back and Forward shall restore the corresponding page or selected detail view. | Should |
-| FR-11 | The sidebar shall omit a separate name wordmark, and pages shall omit the repeated privacy footer. | Must |
+| FR-11 | The shared layout shall show a concise privacy statement in the footer and omit a separate name wordmark. | Must |
 
 ## Non-functional requirements
 

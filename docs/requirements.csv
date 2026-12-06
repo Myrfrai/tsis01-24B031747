@@ -9,7 +9,7 @@ FR-07,FR,,Provide accessible GitHub and LinkedIn links in the sidebar,Must,2
 FR-08,FR,,Allow switching between Kazakh Russian and English on main and detail views,Must,2
 FR-09,FR,,Preserve the current view when changing language and remember the selected language,Must,2
 FR-10,FR,,Restore the corresponding page or detail view with browser Back and Forward,Should,2
-FR-11,FR,,Omit a separate sidebar name wordmark and repeated privacy footer,Must,2
+FR-11,FR,,Shared layout shows a concise privacy statement in the footer and omits a separate sidebar name wordmark,Must,2
 NFR-01,NFR,,Reflow for common desktop and mobile viewport sizes without horizontal scrolling,Must,3
 NFR-02,NFR,,Use semantic structure keyboard-operable navigation visible focus readable contrast and meaningful alternative text,Must,3
 NFR-03,NFR,,Keep unapproved personal data credentials and private files out of the public site and repository,Must,3
