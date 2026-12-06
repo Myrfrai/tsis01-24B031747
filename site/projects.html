@@ -16,7 +16,7 @@
           const file = location.pathname.split("/").pop();
           const pageForFile = file === "projects.html" ? "projects" : file === "interests.html" ? "interests" : "home";
           const route = location.hash.slice(1);
-          if (new URLSearchParams(location.search).has("project") || new URLSearchParams(route).has("project")) {
+          if (new URLSearchParams(location.search).has("project") || new URLSearchParams(location.search).has("book") || new URLSearchParams(route).has("project") || new URLSearchParams(route).has("book")) {
             document.documentElement.classList.add("route-pending");
           }
           if (["home", "projects", "interests"].includes(route) && route !== pageForFile) {
@@ -28,6 +28,7 @@
     <link rel="stylesheet" href="styles.css">
     <script src="project-readmes.js" defer></script>
     <script src="project-readmes-localized.js" defer></script>
+    <script src="book-reviews.js" defer></script>
     <script src="site.js" defer></script>
   </head>
   <body>

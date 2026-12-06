@@ -16,7 +16,7 @@
           const file = location.pathname.split("/").pop();
           const pageForFile = file === "projects.html" ? "projects" : file === "interests.html" ? "interests" : "home";
           const route = location.hash.slice(1);
-          if (new URLSearchParams(location.search).has("project") || new URLSearchParams(route).has("project")) {
+          if (new URLSearchParams(location.search).has("project") || new URLSearchParams(location.search).has("book") || new URLSearchParams(route).has("project") || new URLSearchParams(route).has("book")) {
             document.documentElement.classList.add("route-pending");
           }
           if (["home", "projects", "interests"].includes(route) && route !== pageForFile) {
@@ -27,6 +27,7 @@
     </script>
     <link rel="stylesheet" href="styles.css">
     <script src="project-readmes.js" defer></script>
+    <script src="book-reviews.js" defer></script>
     <script src="site.js" defer></script>
   </head>
   <body>
@@ -63,18 +64,9 @@
           <section class="interest-section" id="reading" aria-labelledby="reading-heading">
             <h2 id="reading-heading" data-i18n="readingHeading">Прочитанные книги</h2>
             <div class="interest-gallery books-gallery">
-              <figure class="interest-item">
-                <img src="assets/book-cuckoos-nest.png" alt="Обложка книги One Flew Over the Cuckoo's Nest" data-i18n-alt="cuckoosAlt">
-                <figcaption data-i18n="cuckoosTitle">One Flew Over the Cuckoo's Nest</figcaption>
-              </figure>
-              <figure class="interest-item">
-                <img src="assets/book-1984.png" alt="Обложка книги 1984" data-i18n-alt="book1984Alt">
-                <figcaption data-i18n="book1984Title">1984</figcaption>
-              </figure>
-              <figure class="interest-item">
-                <img src="assets/book-great-gatsby.png" alt="Обложка книги The Great Gatsby" data-i18n-alt="gatsbyAlt">
-                <figcaption data-i18n="gatsbyTitle">The Great Gatsby</figcaption>
-              </figure>
+              <a class="interest-item book-card-link" href="interests.html?book=cuckoos" data-book-slug="cuckoos"><img src="assets/book-cuckoos-nest.png" alt="Обложка книги One Flew Over the Cuckoo's Nest" data-i18n-alt="cuckoosAlt"><span class="book-caption" data-i18n="cuckoosTitle">One Flew Over the Cuckoo's Nest</span></a>
+              <a class="interest-item book-card-link" href="interests.html?book=book1984" data-book-slug="book1984"><img src="assets/book-1984.png" alt="Обложка книги 1984" data-i18n-alt="book1984Alt"><span class="book-caption" data-i18n="book1984Title">1984</span></a>
+              <a class="interest-item book-card-link" href="interests.html?book=gatsby" data-book-slug="gatsby"><img src="assets/book-great-gatsby.png" alt="Обложка книги The Great Gatsby" data-i18n-alt="gatsbyAlt"><span class="book-caption" data-i18n="gatsbyTitle">The Great Gatsby</span></a>
             </div>
           </section>
 

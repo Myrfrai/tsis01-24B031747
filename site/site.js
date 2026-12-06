@@ -53,6 +53,9 @@ const translations = {
     overviewInterestsTail: " размещены мои сертификаты.",
     projectsHeading: "Проекты",
     projectDetailPageTitle: "Подробности проекта",
+    bookDetailPageTitle: "Мои отзывы о книгах",
+    bookDetailDescription: "Личные впечатления Даулета Ержанулы о прочитанных книгах.",
+    bookBackToInterests: "← Назад к интересам",
     projectDetailsCta: "Подробности проекта →",
     backToProjects: "← Назад к проектам",
     projectReadmeTitle: "Описание из README",
@@ -61,12 +64,12 @@ const translations = {
     readingHeading: "Прочитанные книги",
     gamingHeading: "Гейминг",
     coursesHeading: "Пройденные курсы",
-    cuckoosAlt: "Обложка книги One Flew Over the Cuckoo's Nest",
-    cuckoosTitle: "One Flew Over the Cuckoo's Nest",
+    cuckoosAlt: "Обложка книги «Пролетая над гнездом кукушки»",
+    cuckoosTitle: "Пролетая над гнездом кукушки",
     book1984Alt: "Обложка книги 1984",
     book1984Title: "1984",
     gatsbyAlt: "Обложка книги The Great Gatsby",
-    gatsbyTitle: "The Great Gatsby",
+    gatsbyTitle: "Великий Гэтсби",
     deadlockAlt: "Обложка игры Deadlock",
     isaacAlt: "Обложка игры The Binding of Isaac: Repentance",
     barotraumaAlt: "Обложка игры Barotrauma",
@@ -150,6 +153,9 @@ const translations = {
     overviewInterestsTail: " section includes my certificates.",
     projectsHeading: "Projects",
     projectDetailPageTitle: "Project details",
+    bookDetailPageTitle: "My book reviews",
+    bookDetailDescription: "Daulet Yerzhanuly's personal reviews of books he has read.",
+    bookBackToInterests: "← Back to interests",
     projectDetailsCta: "Project details →",
     backToProjects: "← Back to projects",
     projectReadmeTitle: "README",
@@ -247,6 +253,9 @@ const translations = {
     overviewInterestsTail: " бөлімінде сертификаттарым бар.",
     projectsHeading: "Жобалар",
     projectDetailPageTitle: "Жоба туралы толық ақпарат",
+    bookDetailPageTitle: "Кітаптар туралы пікірлерім",
+    bookDetailDescription: "Даулет Ержанұлының оқыған кітаптары туралы жеке пікірлері.",
+    bookBackToInterests: "← Қызығушылықтарға оралу",
     projectDetailsCta: "Толық ақпарат →",
     backToProjects: "← Жобаларға оралу",
     projectReadmeTitle: "README сипаттамасы",
@@ -255,12 +264,12 @@ const translations = {
     readingHeading: "Оқыған кітаптарым",
     gamingHeading: "Ойындар",
     coursesHeading: "Аяқталған курстар",
-    cuckoosAlt: "One Flew Over the Cuckoo's Nest кітабының мұқабасы",
-    cuckoosTitle: "One Flew Over the Cuckoo's Nest",
+    cuckoosAlt: "«Көкек ұясынан ұшу» кітабының мұқабасы",
+    cuckoosTitle: "Көкек ұясынан ұшу",
     book1984Alt: "1984 кітабының мұқабасы",
     book1984Title: "1984",
     gatsbyAlt: "The Great Gatsby кітабының мұқабасы",
-    gatsbyTitle: "The Great Gatsby",
+    gatsbyTitle: "Ұлы Гэтсби",
     deadlockAlt: "Deadlock ойынының мұқабасы",
     isaacAlt: "The Binding of Isaac: Repentance ойынының мұқабасы",
     barotraumaAlt: "Barotrauma ойынының мұқабасы",
@@ -292,14 +301,19 @@ const translations = {
   }
 };
 
-const pageFiles = { home: "index.html", projects: "projects.html", interests: "interests.html", projectDetail: "projects.html" };
-const pageTitleKeys = { home: "homeTitle", projects: "projectsTitle", interests: "interestsTitle", projectDetail: "projectDetailPageTitle" };
+const pageFiles = { home: "index.html", projects: "projects.html", interests: "interests.html", projectDetail: "projects.html", bookDetail: "interests.html" };
+const pageTitleKeys = { home: "homeTitle", projects: "projectsTitle", interests: "interestsTitle", projectDetail: "projectDetailPageTitle", bookDetail: "bookDetailPageTitle" };
 const projectDetails = {
   spacecraft: { titleKey: "spacecraftTitle", repository: "https://github.com/Myrfrai/spark2022-space-debris-detection" },
   cifar: { titleKey: "cifarTitle", repository: "https://github.com/Myrfrai/cifar-10" },
   insurance: { titleKey: "insuranceTitle", repository: "https://github.com/Myrfrai/medical_insurance_cost" },
   clustering: { titleKey: "clustersTitle", repository: "https://github.com/Myrfrai/credit_card_clustering" },
   movies: { titleKey: "moviesTitle", repository: "https://github.com/Myrfrai/RS_MovieLens100K" }
+};
+const bookDetails = {
+  cuckoos: { titleKey: "cuckoosTitle", image: "assets/book-cuckoos-nest.png" },
+  book1984: { titleKey: "book1984Title", image: "assets/book-1984.png" },
+  gatsby: { titleKey: "gatsbyTitle", image: "assets/book-great-gatsby.png" }
 };
 const pageMarkup = {
   home: `
@@ -337,6 +351,12 @@ const pageMarkup = {
       <h2 class="readme-heading" data-i18n="projectReadmeTitle">Описание из README</h2>
       <article class="readme-content" id="project-readme"></article>
     </main>`,
+  bookDetail: `
+    <main class="main-content project-detail-content book-detail-content">
+      <a class="back-to-projects route-link" href="interests.html" data-page="interests" data-i18n="bookBackToInterests">← Назад к интересам</a>
+      <header class="page-heading project-detail-heading"><h1 data-book-title></h1></header>
+      <article class="readme-content book-review-content" id="book-review"></article>
+    </main>`,
   interests: `
     <main class="main-content interests-content">
       <header class="page-heading"><h1 data-i18n="interestsHeading">Интересы</h1></header>
@@ -344,9 +364,9 @@ const pageMarkup = {
         <section class="interest-section" id="reading" aria-labelledby="reading-heading">
           <h2 id="reading-heading" data-i18n="readingHeading">Прочитанные книги</h2>
           <div class="interest-gallery books-gallery">
-            <figure class="interest-item"><img src="assets/book-cuckoos-nest.png" alt="Обложка книги One Flew Over the Cuckoo's Nest" data-i18n-alt="cuckoosAlt"><figcaption data-i18n="cuckoosTitle">One Flew Over the Cuckoo's Nest</figcaption></figure>
-            <figure class="interest-item"><img src="assets/book-1984.png" alt="Обложка книги 1984" data-i18n-alt="book1984Alt"><figcaption data-i18n="book1984Title">1984</figcaption></figure>
-            <figure class="interest-item"><img src="assets/book-great-gatsby.png" alt="Обложка книги The Great Gatsby" data-i18n-alt="gatsbyAlt"><figcaption data-i18n="gatsbyTitle">The Great Gatsby</figcaption></figure>
+            <a class="interest-item book-card-link" href="interests.html?book=cuckoos" data-book-slug="cuckoos"><img src="assets/book-cuckoos-nest.png" alt="Обложка книги One Flew Over the Cuckoo's Nest" data-i18n-alt="cuckoosAlt"><span class="book-caption" data-i18n="cuckoosTitle">One Flew Over the Cuckoo's Nest</span></a>
+            <a class="interest-item book-card-link" href="interests.html?book=book1984" data-book-slug="book1984"><img src="assets/book-1984.png" alt="Обложка книги 1984" data-i18n-alt="book1984Alt"><span class="book-caption" data-i18n="book1984Title">1984</span></a>
+            <a class="interest-item book-card-link" href="interests.html?book=gatsby" data-book-slug="gatsby"><img src="assets/book-great-gatsby.png" alt="Обложка книги The Great Gatsby" data-i18n-alt="gatsbyAlt"><span class="book-caption" data-i18n="gatsbyTitle">The Great Gatsby</span></a>
           </div>
         </section>
         <section class="interest-section" id="gaming" aria-labelledby="gaming-heading">
@@ -382,6 +402,7 @@ let currentPage = "home";
 let currentLanguage = "ru";
 let pageKey = "homeTitle";
 let currentProjectSlug = null;
+let currentBookSlug = null;
 const languageSelects = document.querySelectorAll(".language-select");
 
 function projectSlugFromLocation() {
@@ -389,6 +410,13 @@ function projectSlugFromLocation() {
   const hashSlug = new URLSearchParams(location.hash.slice(1)).get("project");
   const slug = querySlug || hashSlug || history.state?.project;
   return Object.hasOwn(projectDetails, slug) ? slug : null;
+}
+
+function bookSlugFromLocation() {
+  const querySlug = new URLSearchParams(location.search).get("book");
+  const hashSlug = new URLSearchParams(location.hash.slice(1)).get("book");
+  const slug = querySlug || hashSlug || history.state?.book;
+  return Object.hasOwn(bookDetails, slug) ? slug : null;
 }
 
 function setLanguage(language) {
@@ -424,6 +452,19 @@ function setLanguage(language) {
     }
     if (details && repository) repository.href = details.repository;
   }
+  if (currentPage === "bookDetail") {
+    const details = bookDetails[currentBookSlug];
+    const title = details && dictionary[details.titleKey];
+    const heading = document.querySelector("[data-book-title]");
+    if (title && heading) {
+      heading.textContent = title;
+      document.title = `${title} — ${dictionary.bookDetailPageTitle}`;
+    }
+  }
+  const bookReview = document.querySelector("#book-review");
+  if (bookReview && bookDetails[currentBookSlug]) {
+    bookReview.innerHTML = window.bookReviews?.[selected]?.[currentBookSlug] || dictionary.projectNotFound;
+  }
   const readme = document.querySelector("#project-readme");
   const readmeDetails = projectDetails[currentProjectSlug];
   if (readme && readmeDetails) {
@@ -447,6 +488,7 @@ function pageFromPath(pathname) {
 }
 
 function pageFromLocation() {
+  if (bookSlugFromLocation()) return "bookDetail";
   if (projectSlugFromLocation()) return "projectDetail";
   const hashPage = location.hash.slice(1);
   if (pageMarkup[hashPage]) return hashPage;
@@ -455,7 +497,7 @@ function pageFromLocation() {
 }
 
 function updateActiveNavigation(page) {
-  const activePage = page === "projectDetail" ? "projects" : page;
+  const activePage = page === "projectDetail" ? "projects" : page === "bookDetail" ? "interests" : page;
   document.querySelectorAll(".main-nav a").forEach((link) => {
     const active = pageFromPath(new URL(link.href, location.href).pathname) === activePage;
     link.classList.toggle("active", active);
@@ -464,7 +506,7 @@ function updateActiveNavigation(page) {
   });
 }
 
-function renderPageContent(page, projectSlug = null) {
+function renderPageContent(page, projectSlug = null, bookSlug = null) {
   const template = document.createElement("template");
   template.innerHTML = pageMarkup[page].trim();
   const nextMain = template.content.firstElementChild;
@@ -474,6 +516,7 @@ function renderPageContent(page, projectSlug = null) {
   currentMain.replaceWith(nextMain);
   currentPage = page;
   currentProjectSlug = page === "projectDetail" ? projectSlug || projectSlugFromLocation() : null;
+  currentBookSlug = page === "bookDetail" ? bookSlug || bookSlugFromLocation() : null;
   pageKey = pageTitleKeys[page];
   const description = document.querySelector("meta[name='description'][data-meta-key]");
   if (description) description.dataset.metaKey = page === "projectDetail" ? "projectDetailDescription" : `${page}Description`;
@@ -488,21 +531,27 @@ function renderPageContent(page, projectSlug = null) {
       readme.textContent = translations[currentLanguage].projectNotFound;
     }
   }
+  if (page === "bookDetail") {
+    const details = bookDetails[currentBookSlug];
+    const heading = nextMain.querySelector("[data-book-title]");
+    if (details && heading) heading.textContent = translations[currentLanguage][details.titleKey];
+  }
   updateActiveNavigation(page);
 }
 
-function navigateTo(page, updateHistory = true, projectSlug = null) {
+function navigateTo(page, updateHistory = true, projectSlug = null, bookSlug = null) {
   const nextProjectSlug = page === "projectDetail" ? projectSlug || projectSlugFromLocation() : null;
-  if (!pageMarkup[page] || (page === currentPage && (page !== "projectDetail" || nextProjectSlug === currentProjectSlug))) return Promise.resolve();
+  const nextBookSlug = page === "bookDetail" ? bookSlug || bookSlugFromLocation() : null;
+  if (!pageMarkup[page] || (page === currentPage && (page === "projectDetail" ? nextProjectSlug === currentProjectSlug : page !== "bookDetail" || nextBookSlug === currentBookSlug))) return Promise.resolve();
   if (updateHistory) {
     const destination = location.protocol === "file:"
-      ? page === "projectDetail" ? `#project=${encodeURIComponent(nextProjectSlug)}` : `#${page}`
-      : page === "projectDetail" ? `${new URL(pageFiles.projects, location.href).pathname}?project=${encodeURIComponent(nextProjectSlug)}` : new URL(pageFiles[page], location.href).pathname;
-    history.pushState({ page, project: nextProjectSlug }, "", destination);
+      ? page === "projectDetail" ? `#project=${encodeURIComponent(nextProjectSlug)}` : page === "bookDetail" ? `#book=${encodeURIComponent(nextBookSlug)}` : `#${page}`
+      : page === "projectDetail" ? `${new URL(pageFiles.projects, location.href).pathname}?project=${encodeURIComponent(nextProjectSlug)}` : page === "bookDetail" ? `${new URL(pageFiles.bookDetail, location.href).pathname}?book=${encodeURIComponent(nextBookSlug)}` : new URL(pageFiles[page], location.href).pathname;
+    history.pushState({ page, project: nextProjectSlug, book: nextBookSlug }, "", destination);
   }
 
   const update = () => {
-    renderPageContent(page, nextProjectSlug);
+    renderPageContent(page, nextProjectSlug, nextBookSlug);
     setLanguage(currentLanguage);
     window.scrollTo(0, 0);
   };
@@ -514,6 +563,12 @@ function navigateTo(page, updateHistory = true, projectSlug = null) {
 
 document.addEventListener("click", (event) => {
   if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  const bookCard = event.target.closest(".book-card-link");
+  if (bookCard) {
+    event.preventDefault();
+    navigateTo("bookDetail", true, null, bookCard.dataset.bookSlug);
+    return;
+  }
   const projectCard = event.target.closest(".project-card-link");
   if (projectCard) {
     event.preventDefault();
@@ -534,15 +589,17 @@ document.addEventListener("click", (event) => {
 window.addEventListener("popstate", () => {
   const page = pageFromLocation();
   const projectSlug = projectSlugFromLocation();
-  if (page !== currentPage || (page === "projectDetail" && projectSlug !== currentProjectSlug)) navigateTo(page, false, projectSlug);
+  const bookSlug = bookSlugFromLocation();
+  if (page !== currentPage || (page === "projectDetail" && projectSlug !== currentProjectSlug) || (page === "bookDetail" && bookSlug !== currentBookSlug)) navigateTo(page, false, projectSlug, bookSlug);
 });
 
 let savedLanguage = "ru";
 try { savedLanguage = localStorage.getItem("portfolio-language") || "ru"; } catch {}
 currentProjectSlug = projectSlugFromLocation();
+currentBookSlug = bookSlugFromLocation();
 currentPage = pageFromLocation();
 pageKey = pageTitleKeys[currentPage];
-if (currentPage !== pageFromPath(location.pathname)) renderPageContent(currentPage, currentProjectSlug);
+if (currentPage !== pageFromPath(location.pathname)) renderPageContent(currentPage, currentProjectSlug, currentBookSlug);
 try {
   setLanguage(savedLanguage);
 } finally {
